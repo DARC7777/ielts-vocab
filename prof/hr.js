@@ -560,7 +560,7 @@ eNPS (employee net promoter score) | eNPS (índice de recomendación de los empl
 Retention rate (HR) | Tasa de retención
 Voluntary turnover | Rotación voluntaria
 Involuntary turnover | Rotación involuntaria
-Attrition (HR) | Desgaste de personal
+Attrition (HR) | Pérdida de personal, rotación
 HR metrics | Indicadores de gestión humana
 HR analytics | Analítica de recursos humanos
 HR policy | Política de recursos humanos
@@ -617,7 +617,7 @@ Restructuring (HR) | Reestructuración
 Downsizing | Reducción de personal
 Collective dismissal | Despido colectivo
 Redundancy | Supresión del cargo
-Outplacement | Recolocación (outplacement)
+Outplacement | Outplacement (reubicación laboral)
 Change management (HR) | Gestión del cambio
 Organizational culture | Cultura organizacional
 Company values (HR) | Valores de la empresa
@@ -780,7 +780,7 @@ She exceeded expectations this year. | Ella superó las expectativas este año.
 We'll set your OKRs for next quarter. | Fijaremos tus OKR para el próximo trimestre.
 He's a flight risk; we should talk to him. | Él tiene riesgo de irse; deberíamos hablar con él.
 The restructuring will affect two departments. | La reestructuración afectará a dos áreas.
-We offer outplacement support to employees who leave. | Ofrecemos apoyo de recolocación a los empleados que salen.
+We offer outplacement support to employees who leave. | Ofrecemos apoyo de outplacement (reubicación laboral) a los empleados que salen.
 We have a succession plan for every key position. | Tenemos un plan de sucesión para cada cargo clave.
 The complaint will be handled confidentially. | La queja se tratará de forma confidencial.
 We have a zero tolerance policy for harassment. | Tenemos una política de tolerancia cero frente al acoso.
@@ -1057,7 +1057,7 @@ Mentoring | Mentoría
 Leadership program | Programa de liderazgo
 Train the trainer | Formación de formadores
 Training evaluation | Evaluación de la capacitación
-Certificate of completion | Certificado de asistencia
+Certificate of completion | Certificado de finalización, certificado de aprobación
 Knowledge transfer | Transferencia de conocimiento
 Microlearning | Microaprendizaje
 Corporate trainer (title) | Capacitador corporativo
@@ -1295,7 +1295,7 @@ Class period | Hora de clase
 Recess | Recreo
 Grade (level) | Grado
 Class (group) | Curso
-Subject | Asignatura
+Subject | Materia, asignatura
 Lesson | Lección
 Unit (curriculum) | Unidad
 Topic (lesson) | Tema
@@ -1434,7 +1434,7 @@ Scaffolding | Andamiaje
 Modeling (teaching) | Modelado
 Guided practice | Práctica guiada
 Independent practice | Práctica independiente
-Exit ticket | Boleto de salida
+Exit ticket | Ticket de salida
 Think-pair-share | Pensar, emparejar y compartir
 Graphic organizer | Organizador gráfico
 Mind map | Mapa mental
@@ -1535,7 +1535,7 @@ I'll meet with the parents on Thursday afternoon. | Me reuniré con los padres e
 We have a field trip to the museum next week. | Tenemos una salida pedagógica al museo la próxima semana.
 The school has a zero tolerance policy for bullying. | El colegio tiene tolerancia cero frente al matoneo.
 The coordinator will observe my lesson tomorrow. | El coordinador observará mi clase mañana.
-Fill in the exit ticket before you leave. | Llenen el boleto de salida antes de irse.
+Fill in the exit ticket before you leave. | Llenen el ticket de salida antes de irse.
 Make a mind map with the main ideas. | Hagan un mapa mental con las ideas principales.
 Mistakes are part of learning. | Los errores son parte del aprendizaje.
 Who wants to volunteer? | ¿Quién quiere participar como voluntario?
@@ -1850,7 +1850,7 @@ Off the record | Extraoficialmente
 On the record | Oficialmente
 Quote (press) | Cita
 Headline | Titular
-Lead (article) | Entradilla
+Lead (article) | Lead, entrada (de la noticia)
 Media monitoring | Monitoreo de medios
 Press clipping | Recorte de prensa
 Share of voice | Participación de voz
@@ -1910,7 +1910,7 @@ Media interview | Entrevista con medios
 TV interview | Entrevista en televisión
 Radio interview | Entrevista radial
 Live broadcast | Transmisión en vivo
-Livestream | Transmisión en directo
+Livestream | Transmisión en vivo (por internet)
 Webinar (communications) | Seminario web
 Corporate video | Video corporativo
 Testimonial video | Video testimonial
@@ -2003,7 +2003,7 @@ The awareness campaign starts next week. | La campaña de sensibilización empie
 Please send me the copy for approval. | Por favor envíame el texto para aprobación.
 The graphic designer is working on the key visual. | El diseñador gráfico está trabajando en la pieza principal.
 The CEO's speech needs to be shorter. | El discurso del presidente tiene que ser más corto.
-We'll livestream the event on our social media. | Transmitiremos el evento en directo por nuestras redes.
+We'll livestream the event on our social media. | Transmitiremos el evento en vivo por nuestras redes.
 The journalist asked for an interview with the director. | El periodista pidió una entrevista con el director.
 Internal communication keeps employees informed and engaged. | La comunicación interna mantiene a los empleados informados y comprometidos.
 The message must be clear, short and consistent. | El mensaje debe ser claro, corto y coherente.

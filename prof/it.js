@@ -75,7 +75,7 @@ Laptop | Computador portátil
 Screen | Pantalla
 Keyboard | Teclado
 Printer | Impresora
-Router | Enrutador (router)
+Router | Router (enrutador)
 Wi-Fi | Wifi
 Browser | Navegador
 Download | Descarga
@@ -1453,7 +1453,7 @@ Security analyst | Analista de seguridad
 Security engineer | Ingeniero de seguridad
 Penetration tester | Pentester
 SOC analyst | Analista de SOC
-Incident responder | Respondedor de incidentes
+Incident responder | Encargado de respuesta a incidentes
 Security architect | Arquitecto de seguridad
 Security consultant | Consultor de seguridad
 Security certification | Certificación en seguridad
@@ -1915,7 +1915,7 @@ Eventual consistency | Consistencia eventual
 Distributed system | Sistema distribuido
 Fault tolerance | Tolerancia a fallos
 Resilience (system) | Resiliencia
-Circuit breaker (software) | Cortocircuito (circuit breaker)
+Circuit breaker (software) | Interruptor de circuito (circuit breaker)
 Retry policy | Política de reintentos
 Rate limiting | Limitación de tasa
 Throughput (system) | Rendimiento
@@ -1990,7 +1990,7 @@ Long-term vision (IT) | Visión de largo plazo
 Technical feasibility | Viabilidad técnica
 Architecture runway | Pista de arquitectura
 Solution architecture document | Documento de arquitectura de la solución
-Architecture trade-offs | Compromisos de arquitectura
+Architecture trade-offs | Concesiones de arquitectura (ventajas y desventajas)
 Cost-performance balance | Equilibrio costo-rendimiento
 Future-proof | Preparado para el futuro
 `, p: `

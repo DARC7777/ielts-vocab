@@ -103,7 +103,7 @@ Gantry crane | Grúa pórtico
 Reach stacker | Montacargas de contenedores (reach stacker)
 Straddle carrier | Carretilla pórtico
 Pallet jack | Gato hidráulico (estibador manual)
-Electric pallet truck | Transpaleta eléctrica
+Electric pallet truck | Estibador eléctrico, transpaleta eléctrica
 Order picker | Recogepedidos
 Reach truck | Montacargas retráctil
 Conveyor belt | Banda transportadora
@@ -191,7 +191,7 @@ Parcel locker | Casillero de paquetes
 Courier | Mensajería
 Courier service | Servicio de mensajería
 Delivery driver | Conductor de entregas
-Delivery van | Furgoneta de reparto
+Delivery van | Camioneta de reparto, van
 Motorbike courier | Mensajero en moto
 Cargo bike | Bicicleta de carga
 Truck driver | Conductor de camión
@@ -393,7 +393,7 @@ Inventory controller | Controlador de inventarios
 Forklift operator | Operador de montacargas
 Picker | Alistador (picker)
 Packer | Empacador
-Loader | Cargador, coterito
+Loader | Cargador, cotero
 Dispatcher | Despachador
 Transport coordinator | Coordinador de transporte
 Logistics coordinator | Coordinador logístico
@@ -463,7 +463,7 @@ Driving restrictions | Restricciones de circulación
 Truck ban | Restricción para camiones
 Night delivery | Entrega nocturna
 Loading zone | Zona de cargue y descargue
-Parking permit | Permiso de estacionamiento
+Parking permit | Permiso de parqueo
 Railway | Ferrocarril
 Freight train | Tren de carga
 Railcar | Vagón
@@ -1033,7 +1033,7 @@ Monthly review | Revisión mensual
 Exception report | Informe de excepciones
 Performance gap | Brecha de desempeño
 Improvement opportunity | Oportunidad de mejora
-Quick win | Victoria rápida
+Quick win | Logro rápido
 Cost reduction initiative | Iniciativa de reducción de costos
 Pilot test | Prueba piloto
 Baseline | Línea base

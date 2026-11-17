@@ -789,7 +789,7 @@ Discount rate | Tasa de descuento
 Growth rate | Tasa de crecimiento
 Year-over-year (YoY) | Interanual, año contra año
 Run rate | Tasa anualizada
-Headcount | Número de empleados, plantilla
+Headcount | Número de empleados, planta de personal
 Rolling forecast | Pronóstico continuo
 Budget variance | Desviación presupuestal
 Actuals | Cifras reales

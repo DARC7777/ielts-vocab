@@ -231,7 +231,7 @@ Discharge (a battery) | Descargar
 Recharge | Recargar
 Power (verb) | Alimentar, impulsar
 Fuel (verb) | Abastecer de combustible
-Refuel | Repostar
+Refuel | Tanquear, cargar combustible
 Burn (fuel) | Quemar
 Emit | Emitir
 Reduce emissions | Reducir emisiones

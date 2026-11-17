@@ -171,7 +171,7 @@ Special price | Precio especial
 Price increase | Aumento de precios
 Price reduction | Reducción de precios
 Markdown | Rebaja
-Sale (discount) | Rebajas, liquidación
+Sale (discount) | Ofertas, liquidación
 Clearance sale | Liquidación
 Promotion code | Código promocional
 Coupon | Cupón
@@ -390,10 +390,10 @@ Cashier | Cajero
 Receipt | Recibo, tirilla
 Store manager | Gerente de tienda
 Sales floor | Piso de ventas
-Fitting room | Probador
+Fitting room | Probador, vestier
 Shop window | Vitrina
 Shopping mall | Centro comercial
-Department store | Almacén por departamentos
+Department store | Almacén de cadena
 Supermarket | Supermercado
 Convenience store | Tienda de conveniencia
 Pop-up store | Tienda temporal
@@ -423,7 +423,7 @@ High season | Temporada alta
 Low season | Temporada baja
 Back-to-school season | Temporada escolar
 Holiday season | Temporada navideña
-Sales season | Temporada de rebajas
+Sales season | Temporada de ofertas
 Cyber Monday | Cyber Monday
 Flash sale | Venta relámpago
 Pricing tier | Nivel de precios
@@ -475,7 +475,7 @@ Misleading advertising | Publicidad engañosa
 Consumer protection | Protección al consumidor
 Consumer rights | Derechos del consumidor
 Terms of sale | Condiciones de venta
-Fine print | Letra pequeña
+Fine print | Letra menuda, letra pequeña
 Hidden costs | Costos ocultos
 Price comparison | Comparación de precios
 Comparison website | Sitio de comparación de precios
@@ -1904,7 +1904,7 @@ Sticking point | Punto de discordia
 Red line | Línea roja
 Non-negotiable | Innegociable
 Ultimatum | Ultimátum
-Bluff | Farol
+Bluff | Blof, fanfarronada
 Deadline pressure | Presión por el plazo
 Walk away | Retirarse (de la negociación)
 Time-out | Pausa
@@ -1952,7 +1952,7 @@ Fallback position | Posición de respaldo
 Concession strategy | Estrategia de concesiones
 Value creation | Creación de valor
 Value claiming | Reclamo de valor
-Expanding the pie | Agrandar el pastel
+Expanding the pie | Agrandar la torta
 Logrolling | Intercambio de concesiones en distintos temas
 Contingent agreement | Acuerdo contingente
 Deal structure | Estructura del acuerdo
@@ -2011,7 +2011,7 @@ We appreciate your offer, but it's below our expectations. | Agradecemos su ofer
 Is this your best and final offer? | ¿Es su mejor y última oferta?
 Let's prepare our fallback position before the meeting. | Preparemos nuestra posición de respaldo antes de la reunión.
 I don't have the authority to accept that. | No tengo autoridad para aceptar eso.
-Let's try to expand the pie before we divide it. | Intentemos agrandar el pastel antes de repartirlo.
+Let's try to expand the pie before we divide it. | Intentemos agrandar la torta antes de repartirla.
 We could tie part of the price to future results. | Podríamos ligar parte del precio a los resultados futuros.
 After three rounds, we reached an agreement in principle. | Después de tres rondas, llegamos a un acuerdo de principio.
 The talks broke down over the payment terms. | Las negociaciones se rompieron por las condiciones de pago.

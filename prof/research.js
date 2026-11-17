@@ -38,7 +38,7 @@ Citation | Cita
 Literature review | Revisión de la literatura
 Research question | Pregunta de investigación
 Research proposal | Propuesta de investigación
-Grant | Subvención, beca de investigación
+Grant | Beca de investigación, financiación
 Funding | Financiación
 Principal investigator | Investigador principal
 Research group | Grupo de investigación
@@ -94,9 +94,9 @@ Supervisor (research) | Director
 Advisor | Asesor
 Thesis committee | Comité de tesis
 Academic career | Carrera académica
-Tenure | Plaza permanente (titularidad)
+Tenure | Cargo de planta, nombramiento permanente
 Sabbatical | Año sabático
-Research stay | Estancia de investigación
+Research stay | Pasantía de investigación, estancia de investigación
 Visiting researcher | Investigador visitante
 Academic exchange | Intercambio académico
 Scientific community | Comunidad científica
@@ -456,7 +456,7 @@ We need ethics approval before collecting data. | Necesitamos el aval del comit�
 The article was retracted because of fabricated data. | El artículo fue retractado por datos inventados.
 Science communication helps people understand research. | La divulgación científica ayuda a las personas a entender la investigación.
 She's a visiting researcher from Brazil. | Ella es una investigadora visitante de Brasil.
-I'm applying for a research stay in Spain. | Me estoy postulando a una estancia de investigación en España.
+I'm applying for a research stay in Spain. | Me estoy postulando a una pasantía de investigación en España.
 Our university created a spin-off to commercialize the technology. | Nuestra universidad creó una spin-off para comercializar la tecnología.
 The results support our hypothesis. | Los resultados respaldan nuestra hipótesis.
 The evidence is inconclusive. | La evidencia no es concluyente.
@@ -496,7 +496,7 @@ The concentration is fifty parts per million. | La concentración es de cincuent
 Repeat each trial three times and calculate the average. | Repite cada ensayo tres veces y calcula el promedio.
 Keep all the other variables constant. | Mantén constantes todas las demás variables.
 This result is anomalous; let's check the equipment. | Este resultado es anómalo; revisemos el equipo.
-I joined a research seedbed in my second year. | Entré a un semillero de investigación en segundo semestre.
+I joined a research seedbed in my second year. | Entré a un semillero de investigación en segundo año.
 We need more women in science and engineering. | Necesitamos más mujeres en ciencia e ingeniería.
 The students presented their projects at the science fair. | Los estudiantes presentaron sus proyectos en la feria de ciencias.
 She's an expert in tropical diseases. | Ella es experta en enfermedades tropicales.
@@ -1061,7 +1061,7 @@ Rotary evaporator | Rotaevaporador
 Separatory funnel | Embudo de separación
 Round-bottom flask | Balón de fondo redondo
 Erlenmeyer flask | Erlenmeyer
-Volumetric flask | Matraz aforado
+Volumetric flask | Balón aforado, matraz aforado
 Pipette (chemistry) | Pipeta
 Graduated pipette | Pipeta graduada
 Condenser (lab) | Refrigerante
@@ -2001,7 +2001,7 @@ The autoclave cycle takes forty-five minutes. | El ciclo del autoclave dura cuar
 Write down every result in the logbook. | Anota cada resultado en la bitácora.
 We received the reagents, but one bottle was broken. | Recibimos los reactivos, pero un frasco llegó roto.
 Close the gas valve when you finish. | Cierra la válvula del gas cuando termines.
-Fill the flask to the mark with distilled water. | Afora el matraz con agua destilada.
+Fill the flask to the mark with distilled water. | Afora el balón con agua destilada.
 Read the volume at the bottom of the meniscus. | Lee el volumen en la parte inferior del menisco.
 Run every sample in duplicate. | Corre cada muestra por duplicado.
 The result is out of range; repeat the analysis. | El resultado está fuera de rango; repite el análisis.

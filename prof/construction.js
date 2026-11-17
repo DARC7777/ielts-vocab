@@ -190,7 +190,7 @@ Water heater (building) | Calentador
 Toilet | Sanitario
 Sink | Lavamanos
 Shower | Ducha
-Faucet | Grifo, llave
+Faucet | Llave, grifo
 Drain (plumbing) | Desagüe
 Septic tank | Pozo séptico
 Painting (building) | Pintura

@@ -120,7 +120,7 @@ Official gazette | Diario oficial
 Ministry of Justice | Ministerio de Justicia
 Prosecutor's office | Fiscalía
 Public defender | Defensor público
-Ombudsman | Defensoría del Pueblo
+Ombudsman | Defensor del Pueblo (Defensoría del Pueblo)
 Supreme Court | Corte Suprema
 Constitutional Court | Corte Constitucional
 Council of State | Consejo de Estado
@@ -518,8 +518,8 @@ Legal education | Educación jurídica
 Rights and duties | Derechos y deberes
 Public institution | Entidad pública
 Control body | Órgano de control
-Comptroller General | Contraloría General
-Inspector General | Procuraduría General
+Comptroller General | Contralor General (Contraloría General)
+Inspector General | Procurador General (Procuraduría General)
 Public servant | Servidor público
 Disciplinary proceedings (public) | Proceso disciplinario
 Fiscal liability | Responsabilidad fiscal
@@ -709,8 +709,8 @@ Perjury | Falso testimonio
 Opening statement | Alegato de apertura
 Closing argument | Alegato de conclusión
 Objection | Objeción
-Sustained (objection) | Ha lugar
-Overruled | No ha lugar
+Sustained (objection) | Aceptada (ha lugar)
+Overruled | Rechazada (no ha lugar)
 Judgment | Fallo
 Favorable ruling | Fallo favorable
 Unfavorable ruling | Fallo desfavorable
@@ -741,7 +741,7 @@ Company incorporation | Constitución de sociedades
 Articles of incorporation | Estatutos sociales
 Bylaws | Estatutos
 Corporate name | Razón social
-Registered office | Domicilio social
+Registered office | Domicilio principal
 Share capital | Capital social
 Authorized capital | Capital autorizado
 Subscribed capital | Capital suscrito
@@ -814,7 +814,7 @@ Criminal proceedings | Proceso penal
 Criminal complaint | Denuncia penal
 Criminal investigation | Investigación penal
 Prosecutor | Fiscal
-Public prosecutor | Fiscal general
+Public prosecutor | Fiscal
 Defense attorney | Abogado defensor
 Accused | Imputado
 Suspect | Sospechoso
@@ -1032,7 +1032,7 @@ I'll draft a legal opinion for the board. | Redacto un concepto jurídico para l
 We'll file the statement of defense before the deadline. | Presentaremos la contestación de la demanda antes del plazo.
 The expert report supports our client's position. | El dictamen pericial respalda la posición de nuestro cliente.
 Objection, your honor. | Objeción, su señoría.
-The judge sustained the objection. | El juez dijo que había lugar a la objeción.
+The judge sustained the objection. | El juez aceptó la objeción.
 The hearing was postponed until next month. | La audiencia se aplazó para el próximo mes.
 We requested precautionary measures to freeze the accounts. | Solicitamos medidas cautelares para congelar las cuentas.
 Our fee is twenty percent of the amount recovered. | Nuestros honorarios son el veinte por ciento del valor recuperado.
@@ -1192,7 +1192,7 @@ False positive (screening) | Falso positivo
 Name match | Coincidencia de nombre
 Bribery | Soborno
 Facilitation payment | Pago de facilitación
-Kickback (compliance) | Coima
+Kickback (compliance) | Comisión ilegal, soborno (serrucho)
 Gifts and hospitality | Regalos e invitaciones
 Gift register | Registro de regalos
 Donations and sponsorships | Donaciones y patrocinios
@@ -1853,7 +1853,7 @@ The company exports to more than twenty countries. | La empresa exporta a más d
 `},
     { en: 'Customs Compliance Specialist', es: 'Especialista en cumplimiento aduanero', w: `
 Customs compliance | Cumplimiento aduanero
-Customs declaration | Declaración de importación
+Customs declaration | Declaración aduanera
 Customs value | Valor en aduana
 Tariff classification | Clasificación arancelaria
 Harmonized System (HS) code | Código arancelario (sistema armonizado)

@@ -1357,7 +1357,7 @@ Tool change | Cambio de herramienta
 Die change | Cambio de troquel
 Quick changeover | Cambio rápido
 Mold maintenance | Mantenimiento de moldes
-Tool crib | Pañol de herramientas
+Tool crib | Almacén de herramientas
 Gauge room | Cuarto de metrología
 Engineering samples | Muestras de ingeniería
 Trial run | Corrida de prueba

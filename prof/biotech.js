@@ -1492,7 +1492,7 @@ Pharmacokinetics | Farmacocinética
 Pharmacodynamics | Farmacodinamia
 Drug candidate | Candidato a fármaco
 Lead compound | Compuesto líder
-High-throughput screening | Cribado de alto rendimiento
+High-throughput screening | Tamizaje de alto rendimiento (cribado)
 Target | Diana terapéutica, blanco
 Mechanism of action | Mecanismo de acción
 Bioavailability | Biodisponibilidad

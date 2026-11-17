@@ -50,7 +50,7 @@ Cost reduction | Reducción de costos
 Return on investment (ROI) | Retorno de la inversión
 Budget | Presupuesto
 Resources | Recursos
-Headcount | Número de empleados, plantilla
+Headcount | Número de empleados, planta de personal
 Outsourcing | Tercerización
 Offshoring | Deslocalización
 Partnership | Alianza
@@ -508,7 +508,7 @@ Articles of association | Estatutos sociales
 Limited liability company (LLC) | Sociedad de responsabilidad limitada
 Sole proprietorship | Empresa unipersonal
 Partnership agreement | Contrato de sociedad
-Registered office | Domicilio social
+Registered office | Domicilio principal
 Business license | Licencia comercial
 Tax ID number | Número de identificación tributaria (NIT)
 Chamber of commerce | Cámara de comercio
@@ -897,7 +897,7 @@ I'll be traveling on business next week. | La próxima semana estaré de viaje d
 I have a layover in Panama. | Tengo una escala en Panamá.
 Could you book a meeting room for ten people? | ¿Podrías reservar una sala de reuniones para diez personas?
 The meeting has been postponed until further notice. | La reunión se aplazó hasta nuevo aviso.
-Sorry, I'm running late. | Perdón, voy retrasado.
+Sorry, I'm running late. | Perdón, voy tarde.
 I'll join the call in five minutes. | Me conecto a la llamada en cinco minutos.
 You're on mute. | Tienes el micrófono apagado.
 Can everyone see my screen? | ¿Todos ven mi pantalla?
@@ -1689,7 +1689,7 @@ Call center | Centro de llamadas
 Contact center | Centro de contacto
 Average handling time | Tiempo medio de atención
 First contact resolution | Resolución en el primer contacto
-Queue | Cola, fila
+Queue | Fila (de espera)
 Waiting list | Lista de espera
 Service desk | Mesa de servicio
 Ticketing system | Sistema de tickets
@@ -1708,7 +1708,7 @@ Facilities management | Gestión de instalaciones
 Asset management | Gestión de activos
 Equipment maintenance | Mantenimiento de equipos
 Maintenance schedule | Programa de mantenimiento
-Breakdown | Avería
+Breakdown | Falla, daño (de un equipo)
 Spare parts inventory | Inventario de repuestos
 Utilities | Servicios públicos
 Energy consumption | Consumo de energía
@@ -1994,7 +1994,7 @@ We need to push the deadline back by two weeks. | Tenemos que aplazar la fecha l
 Let's review the risks in today's status meeting. | Revisemos los riesgos en la reunión de estado de hoy.
 Any change to the scope must go through change control. | Cualquier cambio de alcance debe pasar por control de cambios.
 The go-live is scheduled for March 1st. | La salida en vivo está programada para el 1 de marzo.
-Who is blocking this task? | ¿Qué está bloqueando esta tarea?
+Who is blocking this task? | ¿Quién está bloqueando esta tarea?
 Let's capture the lessons learned before we close the project. | Registremos las lecciones aprendidas antes de cerrar el proyecto.
 Let's kick off the project next Monday. | Arranquemos el proyecto el próximo lunes.
 Who is the owner of this task? | ¿Quién es el responsable de esta tarea?

@@ -141,7 +141,7 @@ Skewed distribution | Distribución sesgada
 Histogram (data) | Histograma
 Bar chart | Gráfico de barras
 Line chart | Gráfico de líneas
-Pie chart | Gráfico circular
+Pie chart | Gráfico de torta, gráfico circular
 Scatter plot | Diagrama de dispersión
 Box plot | Diagrama de caja
 Heat map (data) | Mapa de calor
@@ -315,7 +315,7 @@ Map visualization | Visualización en mapa
 Choropleth map | Mapa coroplético
 Census data | Datos del censo
 Public statistics | Estadísticas públicas
-National statistics office | Departamento Nacional de Estadística (DANE)
+National statistics office | Oficina nacional de estadística (en Colombia, el DANE)
 Economic data | Datos económicos
 Survey design | Diseño de encuestas
 Questionnaire | Cuestionario
@@ -352,7 +352,7 @@ Statistician (data) | Estadístico
 Actuarial analyst (data) | Analista actuarial
 Data consultant | Consultor de datos
 Data annotator | Anotador de datos
-Prompt engineer | Ingeniero de instrucciones
+Prompt engineer | Ingeniero de prompts
 AI product manager | Gerente de producto de IA
 AI trainer | Entrenador de IA
 Technical interview (data) | Entrevista técnica
@@ -564,7 +564,7 @@ The model is only as good as the data it learns from. | El modelo es tan bueno c
 Garbage in, garbage out. | Si entra basura, sale basura.
 The survey has a margin of error of three percent. | La encuesta tiene un margen de error del tres por ciento.
 We used stratified sampling by region and age. | Usamos muestreo estratificado por región y edad.
-The data comes from the national statistics office. | Los datos vienen del Departamento Nacional de Estadística.
+The data comes from the national statistics office. | Los datos vienen de la oficina nacional de estadística (el DANE).
 We matched customer records with fuzzy matching. | Unimos los registros de clientes con coincidencia aproximada.
 The map shows sales by department. | El mapa muestra las ventas por departamento.
 We store more than two petabytes of data. | Almacenamos más de dos petabytes de datos.
@@ -1844,7 +1844,7 @@ Stochastic process | Proceso estocástico
 Monte Carlo simulation | Simulación de Montecarlo
 Volatility | Volatilidad
 Risk-adjusted return | Rentabilidad ajustada al riesgo
-Sharpe ratio | Ratio de Sharpe
+Sharpe ratio | Índice de Sharpe, razón de Sharpe
 Drawdown | Caída máxima (drawdown)
 Portfolio optimization | Optimización de portafolio
 Market microstructure | Microestructura del mercado
@@ -1882,8 +1882,8 @@ Correlation matrix | Matriz de correlación
 Covariance matrix | Matriz de covarianza
 Expected return | Rendimiento esperado
 Excess return | Exceso de rendimiento
-Information ratio | Ratio de información
-Sortino ratio | Ratio de Sortino
+Information ratio | Razón de información
+Sortino ratio | Índice de Sortino, razón de Sortino
 Maximum drawdown | Máxima pérdida desde el pico
 Value at risk (quant) | Valor en riesgo
 Tail risk | Riesgo de cola
@@ -1992,7 +1992,7 @@ Event study | Estudio de eventos
 The strategy looks great in the backtest but fails out of sample. | La estrategia se ve muy bien en el backtest, pero falla fuera de muestra.
 The signal decays after two days. | La señal pierde fuerza después de dos días.
 We need to account for transaction costs. | Tenemos que tener en cuenta los costos de transacción.
-The Sharpe ratio is above two. | El ratio de Sharpe está por encima de dos.
+The Sharpe ratio is above two. | El índice de Sharpe está por encima de dos.
 Let's run a Monte Carlo simulation of the portfolio. | Hagamos una simulación de Montecarlo del portafolio.
 The backtest has look-ahead bias; it uses tomorrow's prices. | El backtest tiene sesgo de anticipación; usa los precios de mañana.
 Slippage ate most of the profits. | El deslizamiento se comió la mayor parte de las ganancias.
