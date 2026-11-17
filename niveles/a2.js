@@ -26,7 +26,7 @@ married to | casado con | w
 full of | lleno de | w
 kind to | amable con | w
 nice to | amable con | w
-fond of | aficionado a | w
+fond of | encariñado con, aficionado a | w
 keen on | entusiasmado con | w
 sure about | seguro de | w
 surprised at | sorprendido por | w
@@ -223,7 +223,7 @@ young | joven | w
 elderly | anciano | w
 middle-aged | de mediana edad | w
 bald | calvo | w
-blonde | rubia | w
+blonde | rubia, mona | w
 dark-haired | de pelo oscuro | w
 red-haired | pelirrojo | w
 curly | crespo | w
@@ -240,7 +240,7 @@ earring | arete | w
 glasses | gafas | w
 ponytail | cola de caballo | w
 braid | trenza | w
-fringe | flequillo | w
+fringe | capul, flequillo | w
 sideburns | patillas | w
 goatee | candado | w
 height | estatura | w
@@ -438,7 +438,7 @@ careless | descuidado | w
 calm | tranquilo | w
 nervous | nervioso | w
 cheerful | alegre | w
-moody | de mal genio | w
+moody | temperamental | w
 confident | seguro de sí mismo | w
 creative | creativo | w
 curious | curioso | w
@@ -543,16 +543,16 @@ quality | cualidad | w
 adventurous | aventurero | w
 bad-tempered | de mal genio | w
 big-headed | creído | w
-caring | cariñoso | w
+caring | atento, protector | w
 charming | encantador | w
 cold | frío | w
 cruel | cruel | w
 crazy | loco | w
 dependable | confiable | w
 energetic | enérgico | w
-foolish | necio | w
+foolish | insensato, tonto | w
 forgetful | olvidadizo | w
-gentle | suave | w
+gentle | delicado, tierno | w
 greedy | codicioso | w
 helpful | servicial | w
 imaginative | imaginativo | w
@@ -613,7 +613,7 @@ full of energy | lleno de energía | e
     { id: "a2-shops-shopping", w: `
 department store | almacén por departamentos | c
 convenience store | tienda de barrio | c
-grocery store | tienda de abarrotes | c
+grocery store | tienda de víveres | c
 jewelry store | joyería | c
 sports store | tienda de deportes | c
 stationery store | papelería | c
@@ -622,7 +622,7 @@ hardware store | ferretería | c
 second-hand shop | tienda de segunda mano | c
 online store | tienda en línea | c
 fitting room | probador | c
-changing room | vestidor | c
+changing room | vestier, probador | c
 shop window | vitrina | c
 opening hours | horario de atención | c
 sales assistant | vendedor | c
@@ -705,7 +705,7 @@ Do you deliver? | ¿Hacen domicilios? | p
 aisle five | pasillo cinco | c
 checkout counter | caja registradora | c
 cash register | caja registradora | c
-customer | comprador | w
+customer | cliente | w
 shopper | comprador | w
 seller | vendedor | w
 owner | dueño | w
@@ -717,7 +717,7 @@ size chart | tabla de tallas | c
 barcode | código de barras | w
 label | etiqueta | w
 coupon | cupón | w
-voucher | vale | w
+voucher | bono, vale | w
 trolley | carrito | w
 escalator | escalera eléctrica | w
 expensive perfume | perfume costoso | c
@@ -769,7 +769,7 @@ money back | devolución del dinero | e
 shop till you drop | comprar hasta cansarse | e
 buy a birthday present | comprar un regalo de cumpleaños | c
 look for a new phone | buscar un celular nuevo | c
-go to the sales | ir a las rebajas | c
+go to the sales | ir a las ofertas | c
 find a good deal | encontrar una buena oferta | c
 pay half now | pagar la mitad ahora | c
 keep the receipt | guardar el recibo | c
@@ -856,7 +856,7 @@ cotton | algodón | w
 wool | lana | w
 silk | seda | w
 leather | cuero | w
-denim | mezclilla | w
+denim | tela de jean | w
 polyester | poliéster | w
 fashion | moda | w
 style | estilo | w
@@ -873,7 +873,7 @@ loose | suelto | w
 baggy | ancho | w
 striped | a rayas | w
 checked | a cuadros | w
-spotted | de lunares | w
+spotted | de pepas, de lunares | w
 long-sleeved | de manga larga | w
 short-sleeved | de manga corta | w
 sleeveless | sin mangas | w
@@ -896,7 +896,7 @@ dress up for a party | arreglarse para una fiesta | c
 wear a suit and tie | usar traje y corbata | c
 wear high heels | usar tacones | c
 wear casual clothes | vestirse informal | c
-wear something warm | ponerse algo caliente | c
+wear something warm | ponerse algo que abrigue | c
 try on some shoes | probarse unos zapatos | c
 fold your clothes | doblar la ropa | c
 iron your shirt | planchar tu camisa | c
@@ -909,7 +909,7 @@ take your clothes to the cleaners | llevar la ropa a la lavandería | c
 match your shoes | combinar con tus zapatos | c
 follow the fashion | seguir la moda | c
 a leather jacket | una chaqueta de cuero | c
-a denim jacket | una chaqueta de mezclilla | c
+a denim jacket | una chaqueta de jean | c
 a wool scarf | una bufanda de lana | c
 a silk blouse | una blusa de seda | c
 a cotton T-shirt | una camiseta de algodón | c
@@ -999,7 +999,7 @@ a gray suit | un traje gris | c
 new sports clothes | ropa deportiva nueva | c
 old jeans with holes | jeans viejos con huecos | c
 cold-weather clothes | ropa para el frío | c
-warm socks | medias calientes | c
+warm socks | medias gruesas | c
 wet shoes | zapatos mojados | c
 dirty boots | botas sucias | c
 clean pajamas | piyama limpia | c
@@ -1013,7 +1013,7 @@ choose a dress | escoger un vestido | c
 put on your boots | ponerte las botas | c
 tie a scarf | amarrar una bufanda | c
 My jacket has a big pocket. | Mi chaqueta tiene un bolsillo grande. | p
-These socks are very warm. | Estas medias son muy calientes. | p
+These socks are very warm. | Estas medias abrigan mucho. | p
 She looks great in that dress. | Se ve muy bien con ese vestido. | p
 I never wear a tie. | Nunca uso corbata. | p
 That hat is too big for you. | Ese sombrero te queda muy grande. | p
@@ -1056,8 +1056,8 @@ change the sheets | cambiar las sábanas | c
 set the table for dinner | poner la mesa para la cena | c
 take out the garbage | sacar la basura | c
 empty the trash can | vaciar la caneca | c
-empty the dishwasher | desocupar el lavaplatos | c
-load the dishwasher | meter la loza al lavaplatos | c
+empty the dishwasher | desocupar el lavavajillas | c
+load the dishwasher | meter la loza al lavavajillas | c
 feed the dog | darle comida al perro | c
 fix the door | arreglar la puerta | c
 repair a chair | reparar una silla | c
@@ -1089,10 +1089,10 @@ clothesline | cuerda de la ropa | w
 laundry basket | canasta de la ropa | c
 trash can | caneca | c
 garbage bag | bolsa de basura | c
-dishwasher | lavaplatos | w
+dishwasher | lavavajillas | w
 dish towel | limpión | c
 dish soap | lavaloza | c
-bleach | blanqueador | w
+bleach | blanqueador, límpido | w
 gloves for cleaning | guantes para limpiar | c
 cleaner | persona de la limpieza | w
 housekeeper | empleada doméstica | w
@@ -1122,7 +1122,7 @@ remove a stain | quitar una mancha | c
 spill some coffee | regar café | c
 break a glass | romper un vaso | c
 drop a plate | dejar caer un plato | c
-clean the toilet | lavar el baño | c
+clean the toilet | lavar el sanitario | c
 clean the mirror | limpiar el espejo | c
 open the windows | abrir las ventanas | c
 buy cleaning products | comprar productos de limpieza | c
@@ -1153,7 +1153,7 @@ This stain won't come out. | Esta mancha no sale. | p
 We need more soap. | Necesitamos más jabón. | p
 Have you done your chores? | ¿Ya hiciste tus quehaceres? | p
 I've just finished cleaning. | Acabo de terminar de limpiar. | p
-The dishwasher is broken. | El lavaplatos está dañado. | p
+The dishwasher is broken. | El lavavajillas está dañado. | p
 spring cleaning | limpieza profunda | c
 household chores | oficios de la casa | c
 cleaning lady | señora del aseo | c
@@ -1266,7 +1266,7 @@ citizen | ciudadano | w
 resident | residente | w
 inhabitant | habitante | w
 population | población | w
-suburb | suburbio | w
+suburb | barrio de las afueras | w
 outskirts | las afueras | w
 district | distrito | w
 slum | barrio de invasión | w
@@ -1463,14 +1463,14 @@ make up | inventar | v
 pass away | fallecer | v
 pay back | devolver dinero | v
 put off | aplazar | v
-put out | apagar | v
+put out | apagar (un fuego) | v
 put up | levantar | v
 run away | escaparse | v
 run out | acabarse | v
 set off | salir de viaje | v
 set up | montar | v
 show off | presumir | v
-shut down | apagar | v
+shut down | apagar (un equipo), cerrar | v
 sort out | resolver | v
 take after | parecerse a | v
 take back | devolver | v
@@ -1479,7 +1479,7 @@ take up | empezar un pasatiempo | v
 tear up | romper en pedazos | v
 think over | pensar bien | v
 try out | probar | v
-turn around | voltear | v
+turn around | darse la vuelta | v
 use up | gastar todo | v
 wake someone up | despertar a alguien | v
 wash up | lavar la loza | v
@@ -1542,7 +1542,7 @@ He made up an excuse. | Se inventó una excusa. | p
 She takes after her father. | Ella se parece a su papá. | p
 I found out yesterday. | Me enteré ayer. | p
 call in | pasar a visitar | v
-fall in | caerse dentro | v
+fall in | derrumbarse, caerse dentro | v
 go off | sonar la alarma | v
 hurry back | volver rápido | v
 look around the shop | mirar por la tienda | c
@@ -1590,7 +1590,7 @@ move away | mudarse lejos | v
 pick out | escoger | v
 point at | señalar a | v
 pour out | servir | v
-pull down | bajar | v
+pull down | bajar, derribar | v
 push away | apartar | v
 put in | meter | v
 reach out | extender la mano | v
@@ -1602,11 +1602,11 @@ slow up | ir más despacio | v
 stand back | hacerse atrás | v
 stay on | quedarse más tiempo | v
 switch on | encender | v
-switch off | desconectar | v
+switch off | apagar | v
 take apart | desarmar | v
 tell on | acusar | v
-throw out | tirar | v
-tie back | amarrar atrás | v
+throw out | botar | v
+tie back | recogerse (el pelo) | v
 try again later | intentar de nuevo después | c
 turn back | devolverse | v
 wear off | pasarse el efecto | v
@@ -1926,7 +1926,7 @@ I have a reservation. | Tengo una reserva. | p
 I'd like to book a room. | Quisiera reservar una habitación. | p
 I'd like a double room. | Quisiera una habitación doble. | p
 I'd like to check in. | Quisiera registrarme. | p
-I'd like to check out. | Quisiera hacer la salida. | p
+I'd like to check out. | Quisiera entregar la habitación. | p
 Do you have any rooms available? | ¿Tienen habitaciones disponibles? | p
 How much is a room per night? | ¿Cuánto cuesta la noche? | p
 How many nights? | ¿Cuántas noches? | p
@@ -2047,7 +2047,7 @@ drawing | dibujo | w
 photography | fotografía | w
 gardening | jardinería | w
 fishing | pesca | w
-camping | campismo | w
+camping | camping, acampar | w
 hiking | senderismo | w
 cycling | ciclismo | w
 swimming | natación | w
@@ -2229,7 +2229,7 @@ go for a coffee | salir a tomar un café | c
 take a long walk | dar una caminata larga | c
 play music with friends | tocar música con amigos | c
 play with the dog | jugar con el perro | c
-a good book | un libro bueno | c
+a good book | un buen libro | c
 a funny film | una película chistosa | c
 an exciting game | un juego emocionante | c
 a relaxing weekend | un fin de semana relajante | c
@@ -2319,10 +2319,10 @@ He talks all the time. | Él habla todo el tiempo. | p
 I talked to my boss today. | Hablé con mi jefe hoy. | p
 We talked for hours. | Hablamos durante horas. | p
 tell off | regañar | v
-talk over | discutir | v
+talk over | hablar a fondo de algo | v
 speak up | hablar más duro | v
 that is to say | es decir | e
-needless to say | ni qué decir | e
+needless to say | sobra decir que | e
 to tell the truth | a decir verdad | e
 generally speaking | en términos generales | e
 strictly speaking | estrictamente hablando | e
@@ -2692,7 +2692,7 @@ long weekend | puente festivo | c
 public holiday | día festivo | c
 national holiday | fiesta nacional | c
 on vacation | de vacaciones | e
-off the beaten track | fuera de lo común | e
+off the beaten track | lejos de las rutas turísticas | e
 a change of scene | un cambio de aires | e
 a week in Spain | una semana en España | c
 two weeks by the sea | dos semanas junto al mar | c
@@ -2757,13 +2757,13 @@ It's my first time here. | Es mi primera vez aquí. | p
 countryside | campo | w
 farm | finca | w
 farmer | campesino | w
-field | potrero | w
+field | campo, potrero | w
 barn | granero | w
 crop | cultivo | w
 harvest | cosecha | w
 tractor | tractor | w
 river | río | w
-stream | arroyo | w
+stream | quebrada, arroyo | w
 pond | estanque | w
 waterfall | cascada | w
 valley | valle | w
@@ -2782,7 +2782,7 @@ bush | arbusto | w
 flower | flor | w
 plant | planta | w
 seed | semilla | w
-soil | suelo | w
+soil | tierra, suelo | w
 mud | barro | w
 rock | roca | w
 stone | piedra | w
@@ -2831,7 +2831,7 @@ a dirt road | una carretera destapada | c
 a mountain path | un sendero de montaña | c
 a wooden bridge | un puente de madera | c
 a coffee farm | una finca cafetera | c
-a dairy farm | una lechería | c
+a dairy farm | una finca lechera | c
 a chicken farm | una granja de pollos | c
 a big field | un potrero grande | c
 a herd of cows | un hato de vacas | c
@@ -2921,7 +2921,7 @@ an old barn | un granero viejo | c
 a long river | un río largo | c
 a beautiful waterfall | una cascada hermosa | c
 a dark forest | un bosque oscuro | c
-a field of corn | un potrero de maíz | c
+a field of corn | un maizal | c
 a field of flowers | un campo de flores | c
 a basket of eggs | una canasta de huevos | c
 a farmer's market | un mercado campesino | c
@@ -3080,7 +3080,7 @@ memory card | tarjeta de memoria | c
 USB stick | memoria USB | c
 hard drive | disco duro | c
 webcam | cámara web | w
-router | enrutador | w
+router | módem, router | w
 internet connection | conexión a internet | c
 Wi-Fi | wifi | w
 website | sitio web | w
@@ -3456,7 +3456,7 @@ fall off a bike | caerse de una bicicleta | c
 break a window | romper una ventana | c
 break a promise | incumplir una promesa | c
 burn the dinner | quemar la cena | c
-ask for help | pedir auxilio | c
+ask for help | pedir ayuda | c
 call a taxi | llamar un taxi | c
 go to the hospital by ambulance | ir al hospital en ambulancia | c
 wait for the mechanic | esperar al mecánico | c

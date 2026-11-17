@@ -26,7 +26,7 @@ help with homework | ayudar con las tareas | c
 unwind after work | relajarse después del trabajo | c
 catch up on sleep | recuperar el sueño | c
 binge-watch a series | ver una serie de corrido | c
-scroll through your phone | pasar el dedo por el celular | c
+scroll through your phone | deslizar la pantalla del celular | c
 fall asleep on the sofa | quedarse dormido en el sofá | c
 sleep in | dormir hasta tarde | v
 lie in | quedarse en la cama | v
@@ -123,7 +123,7 @@ put on the TV | prender el televisor | c
 sit down for dinner | sentarse a cenar | c
 have dinner as a family | cenar en familia | c
 clear the table after dinner | recoger la mesa después de cenar | c
-load the dishwasher after dinner | meter la loza al lavaplatos después de cenar | c
+load the dishwasher after dinner | meter la loza al lavavajillas después de cenar | c
 read a bedtime story | leer un cuento antes de dormir | c
 get ready for bed | alistarse para dormir | c
 put your phone on silent | poner el celular en silencio | c
@@ -203,7 +203,7 @@ take your vitamins | tomarte las vitaminas | c
 walk to the bus stop | caminar al paradero | c
 leave home at seven | salir de casa a las siete | c
 finish around six | terminar a eso de las seis | c
-I rarely stay up after midnight. | Rara vez trasnocho después de medianoche. | p
+I rarely stay up after midnight. | Rara vez me quedo despierto después de medianoche. | p
 Mondays are always the worst. | Los lunes siempre son los peores. | p
 ` },
     { id: "b1-relationships", w: `
@@ -360,7 +360,7 @@ half sister | media hermana | c
 only child | hijo único | c
 twins | gemelos | w
 ancestors | antepasados | w
-crush | enamoramiento | w
+crush | traga, enamoramiento | w
 date | cita | w
 couple | pareja | w
 quarrel | pelea | w
@@ -549,7 +549,7 @@ school rules | normas del colegio | c
 class schedule | horario de clases | c
 classroom | salón de clases | w
 blackboard | tablero | w
-whiteboard | tablero blanco | w
+whiteboard | tablero acrílico | w
 textbook | libro de texto | w
 notebook for class | cuaderno para la clase | c
 dictionary | diccionario | w
@@ -1214,7 +1214,7 @@ smell | olor | w
 sauce | salsa | w
 stew | guiso | w
 omelet | tortilla de huevo | w
-pancakes | pancakes | w
+pancakes | panqueques | w
 salty soup | sopa salada | c
 sweet and sour | agridulce | c
 hot and spicy | picante | c
@@ -1347,7 +1347,7 @@ cleaning service | servicio de limpieza | c
 shuttle bus | bus de traslado | c
 airport shuttle | traslado al aeropuerto | c
 continental breakfast | desayuno continental | c
-evening meal | comida de la noche | c
+evening meal | cena | c
 book online | reservar en línea | c
 book two rooms | reservar dos habitaciones | c
 book a table at the hotel | reservar una mesa en el hotel | c
@@ -1457,7 +1457,7 @@ trunk | baúl | w
 van | camioneta | w
 truck | camión | w
 motorcycle | moto | w
-scooter | patineta | w
+scooter | scooter, motoneta | w
 helicopter | helicóptero | w
 catch a train | tomar un tren | c
 miss your connection | perder la conexión | c
@@ -1536,7 +1536,7 @@ get into the car | subirse al carro | c
 get a bus to the airport | tomar un bus al aeropuerto | c
 get a taxi | conseguir un taxi | c
 catch the last bus | alcanzar el último bus | c
-catch the early train | alcanzar el tren temprano | c
+catch the early train | tomar el tren temprano | c
 miss the last train | perder el último tren | c
 wait for a taxi | esperar un taxi | c
 call a cab | pedir un taxi | c
@@ -1635,17 +1635,17 @@ a broken-down bus | un bus varado | c
 get a seat on the train | conseguir puesto en el tren | c
 change at the next station | cambiar en la próxima estación | c
 drive a truck | manejar un camión | c
-steer the car | conducir el carro | c
+steer the car | manejar el carro | c
 railway station | estación de ferrocarril | c
 ` },
     { id: "b1-houses", w: `
 detached house | casa independiente | c
 semi-detached house | casa pareada | c
-terraced house | casa adosada | c
+terraced house | casa en serie, casa adosada | c
 apartment block | bloque de apartamentos | c
 cottage | casa de campo | w
 basement | sótano | w
-attic | ático | w
+attic | altillo, ático | w
 garage | garaje | w
 fireplace | chimenea | w
 chimney | chimenea exterior | w
@@ -1660,7 +1660,7 @@ bookcase | biblioteca | w
 chest of drawers | cómoda | c
 bedside table | mesa de noche | c
 coffee table | mesa de centro | c
-dishwasher and oven | lavaplatos y horno | c
+dishwasher and oven | lavavajillas y horno | c
 heating | calefacción | w
 real estate agent | agente inmobiliario | c
 for sale sign | letrero de venta | c
@@ -1760,7 +1760,7 @@ live next door | vivir al lado | c
 store things in the basement | guardar cosas en el sótano | c
 take the stairs | subir por las escaleras | c
 ring the bell | tocar el timbre | c
-knock on the door | golpear la puerta | c
+knock on the door | tocar la puerta | c
 lock the windows | cerrar las ventanas con seguro | c
 leave the door open | dejar la puerta abierta | c
 invite friends over | invitar amigos a la casa | c
@@ -1900,7 +1900,7 @@ go to a car show | ir a una feria de carros | c
 go ice skating | ir a patinar sobre hielo | c
 go bowling | ir a jugar bolos | c
 go paragliding | hacer parapente | c
-go whitewater rafting | hacer canotaje | c
+go whitewater rafting | hacer rafting, canotaje | c
 go windsurfing | hacer windsurf | c
 go mountain biking | montar en bicicleta de montaña | c
 go shopping with friends | ir de compras con amigos | c
@@ -1934,7 +1934,7 @@ read science fiction | leer ciencia ficción | c
 read in bed | leer en la cama | c
 read blogs | leer blogs | c
 watch a documentary | ver un documental | c
-watch cartoons | ver caricaturas | c
+watch cartoons | ver muñequitos, dibujos animados | c
 listen to live music | escuchar música en vivo | c
 sing along to the radio | cantar con la radio | c
 dance salsa | bailar salsa | c
@@ -2621,7 +2621,7 @@ source | fuente | w
 live | en vivo | w
 recent | reciente | w
 latest | último | w
-reliable | fiable | w
+reliable | confiable | w
 false | falso | w
 true | verdadero | w
 according to the newspaper | según el periódico | e
@@ -2777,7 +2777,7 @@ ride a camel | montar en camello | c
 hunt wild animals | cazar animales salvajes | c
 see lions at the zoo | ver leones en el zoológico | c
 visit a zoo | visitar un zoológico | c
-catch a fish | atrapar un pez | c
+catch a fish | pescar un pez | c
 catch a mouse | atrapar un ratón | c
 kill a mosquito | matar un zancudo | c
 be afraid of snakes | tenerles miedo a las culebras | c
@@ -2843,7 +2843,7 @@ Please don't feed the animals. | Por favor no alimente a los animales. | p
 a colorful parrot | un loro colorido | c
 a hungry cat | un gato hambriento | c
 a sleeping dog | un perro durmiendo | c
-a flock of chickens | una bandada de gallinas | c
+a flock of chickens | un grupo de gallinas | c
 a giant whale | una ballena gigante | c
 a tiny insect | un insecto diminuto | c
 a wild horse | un caballo salvaje | c
@@ -2875,7 +2875,7 @@ soundtrack | banda sonora | w
 subtitles | subtítulos | w
 trailer | tráiler | w
 sequel | secuela | w
-series finale | final de temporada | c
+series finale | final de la serie | c
 special effects | efectos especiales | c
 action film | película de acción | c
 horror film | película de terror | c
@@ -2883,7 +2883,7 @@ comedy | comedia | w
 romantic comedy | comedia romántica | c
 science fiction | ciencia ficción | c
 thriller | suspenso | w
-cartoon | caricatura | w
+cartoon | dibujo animado | w
 soap opera | telenovela | c
 reality show | programa de telerrealidad | c
 game show | concurso | c
@@ -2897,7 +2897,7 @@ go to the cinema | ir a cine | c
 star in a film | protagonizar una película | c
 direct a movie | dirigir una película | c
 win an Oscar | ganar un Óscar | c
-spoil the ending | dañar el final | c
+spoil the ending | contar el final | c
 based on a true story | basada en una historia real | e
 What's it about? | ¿De qué se trata? | p
 Who's in it? | ¿Quién actúa? | p
@@ -3045,12 +3045,12 @@ a popular comedy series | una serie de comedia popular | c
 a cooking program | un programa de cocina | c
 a quiz show | un programa de preguntas | c
 a nature documentary | un documental de naturaleza | c
-a cartoon for kids | una caricatura para niños | c
+a cartoon for kids | unos dibujos animados para niños | c
 a movie theater downtown | una sala de cine en el centro | c
 an evening at the movies | una noche en el cine | c
 a director's first film | la primera película de un director | c
 a sequel to the film | una secuela de la película | c
-prime time | horario estelar | c
+prime time | horario triple A, horario estelar | c
 pay-per-view | pago por evento | w
 performance | actuación | w
 stunts | escenas de riesgo | w
@@ -3089,7 +3089,7 @@ miss a call | perder una llamada | c
 hang up on someone | colgarle a alguien | c
 put someone on hold | poner a alguien en espera | c
 dial a number | marcar un número | c
-area code | código de área | c
+area code | indicativo | c
 missed call | llamada perdida | c
 landline | teléfono fijo | w
 no signal | sin señal | c
@@ -3238,8 +3238,8 @@ a healthy old age | una vejez saludable | c
 a family of five | una familia de cinco | c
 a large family | una familia numerosa | c
 an only daughter | una hija única | c
-a baby boy | un niño recién nacido | c
-a baby girl | una niña recién nacida | c
+a baby boy | un bebé (niño) | c
+a baby girl | una bebé (niña) | c
 a two-year-old | un niño de dos años | c
 a twenty-year-old student | un estudiante de veinte años | c
 a retired teacher | un profesor jubilado | c
@@ -3247,8 +3247,8 @@ a coming-of-age party | una fiesta de mayoría de edad | c
 a birthday party | una fiesta de cumpleaños | c
 a birthday cake | una torta de cumpleaños | c
 a birthday card | una tarjeta de cumpleaños | c
-a birth certificate | un acta de nacimiento | c
-a death certificate | un acta de defunción | c
+a birth certificate | un registro civil de nacimiento | c
+a death certificate | un certificado de defunción | c
 a family tree | un árbol genealógico | c
 be born in 1990 | nacer en 1990 | c
 be born in Bogotá | nacer en Bogotá | c
@@ -3365,7 +3365,7 @@ baptism | bautizo | w
 christening | bautismo | w
 first communion | primera comunión | c
 high school graduation | grado de bachillerato | c
-sixteenth birthday | cumpleaños dieciséis | c
+sixteenth birthday | cumpleaños número dieciséis | c
 fifteenth birthday party | fiesta de quince años | c
 golden wedding anniversary | bodas de oro | c
 last will | testamento | c
@@ -3413,7 +3413,7 @@ oil slick | mancha de petróleo | c
 clean water | agua limpia | c
 waste of energy | desperdicio de energía | c
 turn off the lights | apagar las luces | c
-walk instead of driving | caminar en lugar de conducir | c
+walk instead of driving | caminar en lugar de manejar | c
 plant more trees | sembrar más árboles | c
 ban plastic bags | prohibir las bolsas plásticas | c
 clean up the beach | limpiar la playa | c

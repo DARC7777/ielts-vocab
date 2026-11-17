@@ -473,8 +473,8 @@ my best friend | mi mejor amigo | c
 my only son | mi único hijo | c
 an only child | hijo único | c
 twin sisters | hermanas gemelas | c
-a baby girl | una niña recién nacida | c
-a baby boy | un niño recién nacido | c
+a baby girl | una bebé (niña) | c
+a baby boy | un bebé (niño) | c
 my mother's sister | la hermana de mi mamá | c
 my father's brother | el hermano de mi papá | c
 my sister's husband | el esposo de mi hermana | c
@@ -588,8 +588,8 @@ My sister lives in Cali. | Mi hermana vive en Cali. | p
 We are a happy family. | Somos una familia feliz. | p
 He is my best friend. | Él es mi mejor amigo. | p
 She is my neighbor. | Ella es mi vecina. | p
-my baby boy | mi bebé niño | c
-my baby girl | mi bebé niña | c
+my baby boy | mi bebé (niño) | c
+my baby girl | mi bebé (niña) | c
 twin brothers | hermanos gemelos | c
 son-in-law | yerno | w
 daughter-in-law | nuera | w
@@ -746,7 +746,7 @@ The school is near. | El colegio queda cerca. | p
 My office is far. | Mi oficina queda lejos. | p
 You are late. | Llegas tarde. | p
 We are early. | Llegamos temprano. | p
-That's right. | Correcto. | p
+That's right. | Así es. | p
 That's wrong. | Eso está mal. | p
 This town is beautiful. | Este pueblo es hermoso. | p
 The street is very noisy. | La calle es muy ruidosa. | p
@@ -779,7 +779,7 @@ a hot day | un día caluroso | c
 a cold night | una noche fría | c
 an old car | un carro viejo | c
 a new shirt | una camisa nueva | c
-a young boy | un niño joven | c
+a young boy | un niño pequeño | c
 an old woman | una mujer mayor | c
 an expensive car | un carro caro | c
 a clean kitchen | una cocina limpia | c
@@ -830,7 +830,7 @@ wash your face | lavarse la cara | c
 make the bed | tender la cama | c
 make breakfast | preparar el desayuno | c
 leave home | salir de casa | c
-catch the bus | alcanzar el bus | c
+catch the bus | tomar el bus | c
 drive to work | manejar al trabajo | c
 walk to school | caminar al colegio | c
 arrive at work | llegar al trabajo | c
@@ -1006,7 +1006,7 @@ drink a glass of water | tomarse un vaso de agua | c
 feed the baby | darle de comer al bebé | c
 play with my kids | jugar con mis hijos | c
 write in my diary | escribir en mi diario | c
-meet a friend for coffee | verse con un amigo para un café | c
+meet a friend for coffee | encontrarse con un amigo para tomar café | c
 I wake up before my alarm. | Me despierto antes de la alarma. | p
 I eat breakfast at home. | Desayuno en casa. | p
 I work from nine to five. | Trabajo de nueve a cinco. | p
@@ -1383,7 +1383,7 @@ Japanese | japonés | w
 South Korea | Corea del Sur | w
 Korean | coreano | w
 India | India | w
-Indian | indio | w
+Indian | indio (de la India) | w
 Thailand | Tailandia | w
 Thai | tailandés | w
 Vietnam | Vietnam | w
@@ -1521,7 +1521,7 @@ cashier | cajero | w
 salesperson | vendedor | w
 price | precio | w
 cash | efectivo | w
-change | vuelto | w
+change | vueltas, cambio | w
 receipt | recibo | w
 discount | descuento | w
 sale | oferta | w
@@ -1579,7 +1579,7 @@ Anything else? | ¿Algo más? | p
 That's all, thank you. | Eso es todo, gracias. | p
 Can I pay by card? | ¿Puedo pagar con tarjeta? | p
 Cash or card? | ¿Efectivo o tarjeta? | p
-Here's your change. | Aquí está su vuelto. | p
+Here's your change. | Aquí tiene sus vueltas. | p
 Here's your receipt. | Aquí está su recibo. | p
 Do you need a bag? | ¿Necesita una bolsa? | p
 What time do you open? | ¿A qué hora abren? | p
@@ -1598,7 +1598,7 @@ These shoes are on sale. | Estos zapatos están en oferta. | p
 This shirt is half price. | Esta camisa está a mitad de precio. | p
 I don't have any cash. | No tengo efectivo. | p
 I only have a big bill. | Solo tengo un billete grande. | p
-Do you have change? | ¿Tiene vuelto? | p
+Do you have change? | ¿Tiene cambio? | p
 The price is good. | El precio es bueno. | p
 Everything is expensive here. | Aquí todo está caro. | p
 Can you give me a discount? | ¿Me hace un descuento? | p
@@ -1610,7 +1610,7 @@ I want a kilo of tomatoes. | Quiero un kilo de tomates. | p
 Half a kilo of cheese, please. | Medio kilo de queso, por favor. | p
 Six eggs, please. | Seis huevos, por favor. | p
 Two loaves of bread, please. | Dos panes, por favor. | p
-Do you sell batteries? | ¿Vende baterías? | p
+Do you sell batteries? | ¿Vende pilas? | p
 Sorry, we don't have any. | Lo siento, no tenemos. | p
 The butcher's is next to the bank. | La carnicería queda al lado del banco. | p
 The customer is waiting. | El cliente está esperando. | p
@@ -1657,7 +1657,7 @@ half a kilo | medio kilo | c
 one dollar | un dólar | c
 one hundred pesos | cien pesos | c
 banknote | billete | w
-purse | monedero | w
+purse | cartera, bolso de mano | w
 credit card | tarjeta de crédito | c
 debit card | tarjeta débito | c
 checkout | caja | w
@@ -1885,7 +1885,7 @@ a long beard | una barba larga | c
 a beautiful smile | una sonrisa hermosa | c
 dry skin | piel seca | c
 dry your hands | sécate las manos | c
-cut your hair | cortarte el pelo | c
+cut your hair | cortarse el pelo | c
 hold my hand | toma mi mano | c
 lift your arm | levanta el brazo | c
 move your legs | mueve las piernas | c
@@ -1903,7 +1903,7 @@ Does your head hurt? | ¿Te duele la cabeza? | p
 Where does it hurt? | ¿Dónde te duele? | p
 It hurts here. | Me duele aquí. | p
 sore feet | pies adoloridos | c
-a big stomach | un estómago grande | c
+a big stomach | una barriga grande | c
 a big head | una cabeza grande | c
 ` },
     { id: "a1-clothes", w: `
@@ -1968,7 +1968,7 @@ a short skirt | una falda corta | c
 blue jeans | jeans azules | c
 black shoes | zapatos negros | c
 white socks | medias blancas | c
-a warm coat | un abrigo caliente | c
+a warm coat | un abrigo grueso | c
 a wool sweater | un saco de lana | c
 a leather belt | un cinturón de cuero | c
 a cotton T-shirt | una camiseta de algodón | c
@@ -2035,7 +2035,7 @@ My favorite shirt is yellow. | Mi camisa favorita es amarilla. | p
 She has a lot of clothes. | Ella tiene mucha ropa. | p
 I need new clothes. | Necesito ropa nueva. | p
 I iron my shirts on Sunday. | Plancho mis camisas el domingo. | p
-These gloves are warm. | Estos guantes son calientes. | p
+These gloves are warm. | Estos guantes abrigan mucho. | p
 This belt is very long. | Este cinturón es muy largo. | p
 My pocket is empty. | Mi bolsillo está vacío. | p
 A button is missing. | Falta un botón. | p
@@ -2066,7 +2066,7 @@ a long skirt | una falda larga | c
 a new hat | un sombrero nuevo | c
 old shoes | zapatos viejos | c
 clean socks | medias limpias | c
-wear a jacket | ponerse una chaqueta | c
+wear a jacket | usar una chaqueta | c
 put on a coat | ponerse un abrigo | c
 take off a hat | quitarse un sombrero | c
 wash clothes | lavar ropa | c
@@ -2114,7 +2114,7 @@ apartment | apartamento | w
 home | hogar | w
 room | habitación | w
 kitchen | cocina | w
-bedroom | dormitorio | w
+bedroom | cuarto, alcoba | w
 bathroom | baño | w
 living room | sala | w
 dining room | comedor | w
@@ -2207,13 +2207,13 @@ Welcome to my home! | ¡Bienvenido a mi casa! | p
 Come in, please. | Sigue, por favor. | p
 Sit down, please. | Siéntate, por favor. | p
 I live in an apartment. | Vivo en un apartamento. | p
-My house has three bedrooms. | Mi casa tiene tres dormitorios. | p
+My house has three bedrooms. | Mi casa tiene tres habitaciones. | p
 There are two bathrooms. | Hay dos baños. | p
 There is a garden behind the house. | Hay un jardín detrás de la casa. | p
 Is there a garage? | ¿Hay garaje? | p
 Our kitchen is small. | Nuestra cocina es pequeña. | p
 The living room is big. | La sala es grande. | p
-My bedroom is upstairs. | Mi dormitorio está arriba. | p
+My bedroom is upstairs. | Mi cuarto está arriba. | p
 The bathroom is downstairs. | El baño está abajo. | p
 Where is the bathroom? | ¿Dónde está el baño? | p
 It's next to the kitchen. | Está al lado de la cocina. | p
@@ -2501,7 +2501,7 @@ a small museum | un museo pequeño | c
 a new bridge | un puente nuevo | c
 get a taxi | conseguir un taxi | c
 get on the train | subirse al tren | c
-walk along the river | caminar por el río | c
+walk along the river | caminar por la orilla del río | c
 meet at the square | verse en la plaza | c
 stay at a hotel | quedarse en un hotel | c
 work in a factory | trabajar en una fábrica | c
@@ -2530,7 +2530,7 @@ special | especial del día | w
 daily menu | corrientazo | w
 terrace | terraza | w
 smoking area | zona de fumadores | w
-restroom | baño público | w
+restroom | baño | w
 vegetarian | vegetariano | w
 ready | listo | w
 order food | pedir comida | c
@@ -2639,8 +2639,8 @@ kids menu | menú infantil | c
 hot sauce | salsa picante | c
 salt and pepper | sal y pimienta | c
 well done | bien asado | c
-medium rare | término medio | c
-rare | jugoso | w
+medium rare | término rojo medio | c
+rare | término rojo | w
 tasty | sabroso | w
 bitter | amargo | w
 frozen | congelado | w
@@ -3050,9 +3050,9 @@ What time is it? | ¿Qué hora es? | p
 It's three o'clock. | Son las tres en punto. | p
 It's half past four. | Son las cuatro y media. | p
 It's a quarter past two. | Son las dos y cuarto. | p
-It's a quarter to six. | Son las seis menos cuarto. | p
+It's a quarter to six. | Son un cuarto para las seis. | p
 It's ten past nine. | Son las nueve y diez. | p
-It's twenty to eight. | Son las ocho menos veinte. | p
+It's twenty to eight. | Son veinte para las ocho. | p
 It's noon. | Es mediodía. | p
 What time does it start? | ¿A qué hora empieza? | p
 It starts at nine thirty. | Empieza a las nueve y media. | p
@@ -3101,7 +3101,7 @@ See you next week. | Nos vemos la próxima semana. | p
 How long is the film? | ¿Cuánto dura la película? | p
 Wait a minute. | Espera un minuto. | p
 Just a moment. | Un momento. | p
-I am late. | Estoy tarde. | p
+I am late. | Voy tarde. | p
 You are early. | Llegaste temprano. | p
 It's time to go. | Es hora de irse. | p
 the first of May | el primero de mayo | c
@@ -3137,7 +3137,7 @@ pay for | pagar por | v
 talk to | hablar con | v
 think about | pensar en | v
 pick up | recoger | v
-put down | poner abajo | v
+put down | dejar, poner (sobre algo) | v
 throw away | botar | v
 give back | devolver | v
 write down | anotar | v
@@ -3289,7 +3289,7 @@ pick up your toys | recoge tus juguetes | c
 put away your clothes | guardar tu ropa | c
 put away the books | guardar los libros | c
 look out | ten cuidado | v
-look up | buscar | v
+look up | buscar (en un diccionario o en internet) | v
 turn up | subir el volumen | v
 turn down | bajar el volumen | v
 eat out on Friday | comer afuera el viernes | c

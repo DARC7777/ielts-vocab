@@ -208,7 +208,7 @@ Hundreds of people are still missing. | Cientos de personas siguen desaparecidas
 ` },
     { id: "b1p-health-problems", w: `
 illness | enfermedad | w
-disease | dolencia | w
+disease | enfermedad | w
 symptom | síntoma | w
 treatment | tratamiento | w
 cure | cura | w
@@ -458,7 +458,7 @@ business class | clase ejecutiva | c
 duty-free shop | tienda libre de impuestos | c
 life jacket | chaleco salvavidas | c
 check in online | hacer el registro en línea | c
-check your bags | facturar las maletas | c
+check your bags | registrar las maletas | c
 board the plane | abordar el avión | c
 go through security | pasar el control de seguridad | c
 go through customs | pasar por aduanas | c
@@ -524,7 +524,7 @@ check-in counter | counter de registro | c
 ticket counter | mostrador de boletos | c
 information desk | punto de información | c
 conveyor belt | banda transportadora | c
-baggage allowance | franquicia de equipaje | c
+baggage allowance | equipaje permitido | c
 baggage carousel | banda de equipaje | c
 luggage tag | etiqueta de equipaje | c
 luggage trolley | carrito para el equipaje | c
@@ -610,7 +610,7 @@ be on standby | estar en lista de espera | c
 Please fasten your seat belt. | Por favor abróchese el cinturón. | p
 Could I have your boarding pass? | ¿Me permite su pasabordo? | p
 Did you pack your bags yourself? | ¿Empacó sus maletas usted mismo? | p
-How many bags are you checking in? | ¿Cuántas maletas va a facturar? | p
+How many bags are you checking in? | ¿Cuántas maletas va a registrar? | p
 Where is the baggage claim? | ¿Dónde está el reclamo de equipaje? | p
 What time do we land? | ¿A qué hora aterrizamos? | p
 We are now ready for takeoff. | Estamos listos para despegar. | p
@@ -815,7 +815,7 @@ a dangerous criminal | un delincuente peligroso | c
 a repeat offender | un reincidente | c
 a young offender | un delincuente juvenil | c
 a violent prisoner | un preso violento | c
-a police raid | una redada | c
+a police raid | un allanamiento, una redada | c
 a police patrol | una patrulla policial | c
 crime scene investigator | investigador de la escena del crimen | c
 the accused | el acusado | c
@@ -856,7 +856,7 @@ identity theft | robo de identidad | c
 drug dealing | tráfico de drogas | c
 smuggling | contrabando | w
 speeding | exceso de velocidad | w
-drunk driving | conducir borracho | c
+drunk driving | manejar borracho | c
 robber | atracador | w
 burglar | ladrón de casas | w
 shoplifter | ladrón de tiendas | w
@@ -887,7 +887,7 @@ drug trafficker | narcotraficante | c
 con artist | estafador | c
 scam | estafa | w
 trespassing | invasión de propiedad | w
-domestic violence | violencia doméstica | c
+domestic violence | violencia intrafamiliar | c
 hate crime | delito de odio | c
 get caught red-handed | ser sorprendido con las manos en la masa | e
 carry out a robbery | cometer un atraco | c
@@ -1439,8 +1439,8 @@ block unwanted calls | bloquear llamadas no deseadas | c
 report a bug | reportar un error | c
 test a new app | probar una aplicación nueva | c
 turn on location | activar la ubicación | c
-log on | conectarse | v
-log off | desconectarse | v
+log on | iniciar sesión | v
+log off | cerrar sesión | v
 ` },
     { id: "b1p-personality", w: `
 self-centered | egocéntrico | w
@@ -1448,7 +1448,7 @@ self-confident person | persona segura de sí misma | c
 narrow-minded | de mente cerrada | w
 broad-minded | de mente amplia | w
 level-headed | equilibrado | w
-hot-headed | impulsivo | w
+hot-headed | exaltado | w
 two-faced | hipócrita | w
 absent-minded | despistado | w
 kind-hearted | de buen corazón | w
@@ -1593,7 +1593,7 @@ talented | talentoso | w
 thorough | minucioso | w
 understanding | comprensivo | w
 warm-hearted | cariñoso | w
-well-educated | bien educado | w
+well-educated | con buena formación académica | w
 hard to get along with | difícil de tratar | c
 kind to everyone | amable con todos | c
 afraid of nothing | sin miedo a nada | c
@@ -1774,7 +1774,7 @@ consumer | consumidor | w
 partner in a business | socio de un negocio | c
 owner of a business | propietario de un negocio | c
 assistant manager | subgerente | c
-agenda | agenda | w
+agenda | orden del día | w
 presentation | presentación | w
 contract with a client | contrato con un cliente | c
 deal | trato | w
@@ -1958,7 +1958,7 @@ garden shed | caseta del jardín | c
 garden furniture | muebles de jardín | c
 property prices | precios de las propiedades | c
 estate agent | agente inmobiliario (Reino Unido) | c
-DIY store | tienda de bricolaje | c
+DIY store | tienda de mejoramiento del hogar | c
 power drill | taladro eléctrico | c
 toolbox | caja de herramientas | w
 hammer | martillo | w
@@ -2439,7 +2439,7 @@ Dolphins are very intelligent. | Los delfines son muy inteligentes. | p
 Most snakes are harmless. | La mayoría de las culebras son inofensivas. | p
 These animals live in large groups. | Estos animales viven en grandes grupos. | p
 Tigers are hunted for their skin. | Los tigres son cazados por su piel. | p
-a wolf pack | una manada de lobos salvaje | c
+a wolf pack | una manada de lobos | c
 a nesting bird | un ave que anida | c
 a huge jaw | una mandíbula enorme | c
 sharp teeth | dientes afilados | c
@@ -2462,7 +2462,7 @@ Bats sleep upside down. | Los murciélagos duermen boca abajo. | p
 author | autor | w
 novelist | novelista | w
 publisher | editorial | w
-best-seller | superventas | w
+best-seller | éxito de ventas | w
 chapter | capítulo | w
 paperback | libro de bolsillo | w
 hardcover | pasta dura | w
@@ -2504,7 +2504,7 @@ travel book | libro de viajes | c
 graphic novel | novela gráfica | c
 main theme | tema principal | c
 surprise ending | final sorpresivo | c
-long-winded | prolijo | w
+long-winded | largo y enredado | w
 heartwarming | conmovedor | w
 suspenseful | lleno de suspenso | w
 lighthearted | ligero | w
@@ -2529,7 +2529,7 @@ a book club meeting | una reunión de club de lectura | c
 a book signing | una firma de libros | c
 a book series | una saga de libros | c
 a famous author | un autor famoso | c
-a best-selling author | un autor de superventas | c
+a best-selling author | un autor de éxitos de ventas | c
 a new novel | una novela nueva | c
 a complicated plot | una trama complicada | c
 a simple plot | una trama sencilla | c
@@ -2560,7 +2560,7 @@ book cover | portada del libro | c
 bookshop | librería | w
 bookshelf | estantería | w
 bookworm | ratón de biblioteca | w
-bookmark | marcapáginas | w
+bookmark | separador | w
 library book | libro de la biblioteca | c
 audiobook | audiolibro | w
 reading list | lista de lectura | c
@@ -2807,7 +2807,7 @@ rain or snow | llueva o nieve | e
 ready and waiting | listo y esperando | e
 ready and willing | listo y dispuesto | e
 right and wrong | el bien y el mal | e
-rise and shine | levántate y brilla | e
+rise and shine | ¡arriba, a levantarse! | e
 risk and reward | riesgo y recompensa | e
 rough and ready | rudimentario | e
 rough and tumble | agitado | e
@@ -2901,7 +2901,7 @@ exotic | exótico | w
 touristy | muy turístico | w
 a trip of a lifetime | el viaje de tu vida | e
 sleeper train | tren con camarotes | c
-hitchhiking | autostop | w
+hitchhiking | pedir aventón, autostop | w
 travel companion | compañero de viaje | c
 holiday photos | fotos de las vacaciones | c
 tourist season | temporada turística | c
@@ -2915,7 +2915,7 @@ get around by bus | moverse en bus | c
 travel the world | viajar por el mundo | c
 catch the sunrise | ver el amanecer | c
 live out of a suitcase | vivir con la maleta a cuestas | e
-a travel guide | un guía de viajes | c
+a travel guide | una guía de viajes | c
 a travel adventure | una aventura de viaje | c
 a traveler's check | un cheque de viajero | c
 a guided city tour | un recorrido guiado por la ciudad | c
@@ -2973,9 +2973,9 @@ tourist attractions | atracciones turísticas | c
 top tourist attraction | principal atracción turística | c
 summer resort | balneario de verano | c
 peak travel season | temporada alta de viajes | c
-sleeping car | coche cama | c
+sleeping car | vagón dormitorio | c
 suitcase on wheels | maleta con ruedas | c
-money belt | riñonera | c
+money belt | cinturón portadinero | c
 hiking boots for the trip | botas de caminata para el viaje | c
 insect repellent | repelente de insectos | c
 first aid kit for travel | botiquín de viaje | c
@@ -2984,7 +2984,7 @@ map of the area | mapa de la zona | c
 tourism | turismo | w
 visitor | visitante | w
 explorer | explorador | w
-hitchhiker | autostopista | w
+hitchhiker | persona que pide aventón | w
 adventure | aventura | w
 excursion | excursión | w
 voyage | travesía | w
@@ -2996,8 +2996,8 @@ scenery | paisaje | w
 sightseer | turista de paseo | w
 customs | costumbres | w
 tradition | tradición | w
-hitchhike | hacer autostop | w
-set off | salir de viaje temprano | v
+hitchhike | pedir aventón | w
+set off | salir de viaje, partir | v
 travel across a country | viajar por un país | c
 travel around Asia | recorrer Asia | c
 travel in comfort | viajar con comodidad | c
@@ -3024,7 +3024,7 @@ take a day trip to the coast | hacer un paseo de un día a la costa | c
 take a boat across the lake | tomar un bote para cruzar el lago | c
 take the train across the country | tomar el tren para atravesar el país | c
 hire a car for a week | alquilar un carro por una semana | c
-hire a bicycle | alquilar una bicicleta en el pueblo | c
+hire a bicycle | alquilar una bicicleta | c
 plan your route | planear tu ruta | c
 plan your holiday | planear tus vacaciones | c
 book a package tour | reservar un paquete turístico | c
@@ -3219,7 +3219,7 @@ be in a mess | estar hecho un desastre | e
 be in hot water | estar en problemas | e
 be stuck in an elevator | estar atrapado en un ascensor | c
 faulty | defectuoso | w
-damaged | averiado | w
+damaged | dañado | w
 unavailable | no disponible | w
 inconvenient | inoportuno | w
 annoying | molesto | w
@@ -3367,7 +3367,7 @@ fear of missing out | miedo a perderse algo | c
 social media addiction | adicción a las redes sociales | c
 vlogger | videobloguero | w
 youtuber | youtuber | w
-streamer | transmisor en vivo | w
+streamer | creador que transmite en vivo | w
 troll | trol | w
 selfie | selfi | w
 tag | etiqueta de foto | w
@@ -3636,7 +3636,7 @@ run off | irse corriendo | v
 send off | enviar por correo | v
 send out | enviar a muchos | v
 set about | ponerse a | v
-set in | establecerse | v
+set in | empezar y persistir | v
 shop around | comparar precios en varias tiendas | v
 shut up | callarse | v
 sit down to dinner | sentarse a cenar | c

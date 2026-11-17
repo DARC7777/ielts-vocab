@@ -115,7 +115,7 @@ bereaved | desconsolado por una muerte | w
 blasé | indiferente por costumbre | w
 buoyant | animado | w
 chagrined | disgustado | w
-complacent | autocomplaciente | w
+complacent | conformista, confiado de más | w
 conflicted | indeciso emocionalmente | w
 despairing | desesperado | w
 distraught | consternado | w
@@ -171,7 +171,7 @@ crack up | desternillarse | v
 dissolve into tears | deshacerse en llanto | c
 gasp in horror | ahogar un grito de horror | c
 get a kick out of something | disfrutar mucho algo | e
-get hot under the collar | enfadarse | e
+get hot under the collar | enojarse, ponerse bravo | e
 get a grip | controlarte | e
 go ballistic | ponerse como una fiera | e
 go to pieces under pressure | derrumbarse bajo presión | c
@@ -452,7 +452,7 @@ sort of thing | ese tipo de asunto | e
 the odd | alguno que otro | e
 the odd mistake | algún que otro error | e
 thereabouts | por ahí | w
-thingamajig | chisme ese | w
+thingamajig | la cosa esa, la vaina esa | w
 thingy | cosito | w
 upwards of | más de | e
 virtually | prácticamente | w
@@ -481,8 +481,8 @@ There were twenty or so people there. | Había unas veinte personas. | p
 He's forty-something. | Tiene cuarenta y tantos. | p
 a certain amount of | cierta cantidad de | e
 a certain something | un no sé qué | e
-a fair bit | bastante rato | e
-a fair few | unos cuantos más | e
+a fair bit | bastante | e
+a fair few | bastantes | e
 a little bit of everything | un poquito de todo | e
 in or around March | hacia marzo | e
 or so they say | o eso dicen | e
@@ -559,7 +559,7 @@ to be realistic | para ser realistas | e
 to be specific | para ser específico | e
 to be truthful | para ser veraz | e
 to begin at the beginning | para empezar por el principio | e
-to break even | quedar a mano | e
+to break even | salir sin pérdidas ni ganancias | e
 to bring something to light | sacar algo a la luz | e
 to call it a day | dar por terminado el día | e
 to catch someone off guard | agarrar a alguien desprevenido | e
@@ -573,7 +573,7 @@ to do with | relacionado con | e
 to draw a blank | no obtener resultado | e
 to draw the line | poner un límite | e
 to err is human | errar es humano | e
-to get a word in edgeways | lograr meter baza | e
+to get a word in edgeways | lograr meter la cucharada | e
 to get to the bottom of it | llegar al fondo del asunto | e
 to get to grips with | hacer frente a | e
 to give an example | para dar un ejemplo | e
@@ -606,7 +606,7 @@ to perfection | a la perfección | e
 to play it safe | no arriesgarse | e
 to pull strings | mover influencias | e
 to put it differently | dicho de otro modo | e
-to put it briefly | en pocas palabras breves | e
+to put it briefly | en resumen | e
 to put it in perspective | para ponerlo en perspectiva | e
 to put it nicely | por decirlo amablemente | e
 to put things right | arreglar las cosas | e
@@ -689,7 +689,7 @@ threaten to leave | amenazar con irse | c
 venture to suggest | atreverse a sugerir | c
 vow to fight | jurar luchar | c
 It remains to be seen. | Está por verse. | p
-It goes without saying. | Ni qué decir tiene. | p
+It goes without saying. | Sobra decirlo. | p
 It's too good to be true. | Es demasiado bueno para ser verdad. | p
 It's nothing to write home about. | No es nada del otro mundo. | p
 That is to say, not now. | Es decir, ahora no. | p
@@ -750,11 +750,11 @@ immensely proud | inmensamente orgulloso | c
 inherently flawed | intrínsecamente defectuoso | c
 keenly aware | muy consciente | c
 notoriously difficult | notoriamente difícil | c
-patently obvious | evidentemente obvio | c
+patently obvious | más que evidente | c
 profoundly affected | profundamente afectado | c
 readily available | fácilmente disponible | c
 richly deserved | muy merecido | c
-sadly mistaken | tristemente equivocado | c
+sadly mistaken | muy equivocado | c
 strikingly similar | sorprendentemente parecido | c
 thoroughly enjoyable | absolutamente disfrutable | c
 woefully inadequate | lamentablemente insuficiente | c
@@ -765,7 +765,7 @@ abundantly clear | sumamente claro | c
 acutely embarrassed | extremadamente avergonzado | c
 amply rewarded | ampliamente recompensado | c
 badly damaged | gravemente dañado | c
-badly needed | muy necesitado | c
+badly needed | que hace mucha falta | c
 barely audible | apenas audible | c
 barely visible | apenas visible | c
 blindingly obvious | evidentísimo | c
@@ -866,7 +866,7 @@ quite extraordinary | realmente extraordinario | c
 radically different | radicalmente diferente | c
 reasonably priced | a un precio razonable | c
 relatively easy | relativamente fácil | c
-reliably informed | informado de fuente fiable | c
+reliably informed | informado de fuente confiable | c
 remarkably well | notablemente bien | c
 ridiculously expensive | ridículamente caro | c
 seemingly impossible | aparentemente imposible | c
@@ -892,7 +892,7 @@ virtually unknown | prácticamente desconocido | c
 visibly shaken | visiblemente conmocionado | c
 visibly upset | visiblemente alterado | c
 vitally important | de vital importancia | c
-well worth | bien vale | c
+well worth | que vale mucho la pena | c
 wholly inappropriate | totalmente inapropiado | c
 widely believed | ampliamente creído | c
 widely regarded | ampliamente considerado | c
@@ -920,7 +920,7 @@ ravenous | hambriento | w
 famished | famélico | w
 starving | muerto de hambre | w
 parched | muerto de sed | w
-tipsy | alegre por el trago | w
+tipsy | prendido, alegre por el trago | w
 hung over | enguayabado | w
 sober | sobrio | w
 mouth-watering | apetitoso | w
@@ -951,7 +951,7 @@ down a drink | beberse algo de un trago | c
 get a table at short notice | conseguir mesa a última hora | c
 overindulge | excederse | w
 wine and dine | agasajar con comida | e
-out of this world | delicioso | e
+out of this world | buenísimo, de otro mundo | e
 a bite to eat | algo de comer | e
 a balanced meal | una comida balanceada | c
 piping hot | muy caliente | c
@@ -1023,7 +1023,7 @@ heartburn | acidez | w
 palate | paladar | w
 portion control | control de porciones | c
 refreshments | refrigerios | w
-sommelier | sumiller | w
+sommelier | catador de vinos, sumiller | w
 teetotaler | abstemio | w
 vegetarianism | vegetarianismo | w
 veganism | veganismo | w
@@ -1051,9 +1051,9 @@ stick to your diet | seguir tu dieta | c
 treat yourself to a dessert | darte el gusto de un postre | c
 watch what you eat | cuidar lo que comes | c
 whet your appetite | abrirte el apetito | e
-drink like a fish | beber como una cuba | e
+drink like a fish | tomar como un cosaco | e
 bite off more than you can chew | abarcar más de lo que se puede | e
-have your cake and eat it | querer el oro y el moro | e
+have your cake and eat it | querer todo al mismo tiempo | e
 a piece of cake for me | pan comido para mí | e
 food for thought | algo en qué pensar | e
 in a nutshell | en pocas palabras | e
@@ -1091,7 +1091,7 @@ an overcooked steak | un filete demasiado cocido | c
 an unappetizing meal | una comida poco apetitosa | c
 drink yourself silly | beber hasta perder el juicio | c
 drink to someone's health | brindar a la salud de alguien | c
-go on a bender | irse de juerga | e
+go on a bender | irse de parranda | e
 go without food for days | pasar días sin comer | c
 have a light lunch | almorzar ligero | c
 have one too many | tomarse una de más | e
@@ -1114,7 +1114,7 @@ at the eleventh hour | en el último momento | e
 at the crack of dawn | al amanecer | e
 at a moment's notice | de un momento a otro | e
 at the drop of a hat | sin pensarlo dos veces | e
-once in a blue moon | de Pascuas a Ramos | e
+once in a blue moon | cada muerte de obispo | e
 for the time being | por el momento | e
 for donkey's years | desde hace siglos | e
 time after time | una y otra vez | e
@@ -1128,7 +1128,7 @@ against the clock | contrarreloj | e
 kill time | matar el tiempo | e
 buy time | ganar tiempo | e
 run out of time | quedarse sin tiempo | e
-the middle of nowhere | el quinto infierno | e
+the middle of nowhere | donde el diablo perdió el poncho | e
 off the beaten track somewhere | en un lugar apartado | e
 in the back of beyond | en el fin del mundo | e
 all over the place | por todas partes | e
@@ -1317,7 +1317,7 @@ time will tell | el tiempo lo dirá | e
 time off | tiempo libre del trabajo | e
 to this very day | hasta el día de hoy | e
 up to now | hasta ahora | e
-up-to-the-minute | al minuto | w
+up-to-the-minute | actualizado al minuto | w
 way back when | hace muchísimo tiempo | e
 when the time comes | cuando llegue el momento | e
 within living memory | en la memoria de los vivos | e
@@ -1333,7 +1333,7 @@ legislation | legislación | w
 bill in parliament | proyecto de ley | c
 referendum | referendo | w
 general election | elecciones generales | c
-ballot | papeleta | w
+ballot | tarjetón, papeleta | w
 polling station | puesto de votación | c
 candidate | candidato | w
 constituency | circunscripción | w
@@ -1538,7 +1538,7 @@ stay in power | seguir en el poder | c
 swing the vote | inclinar la votación | c
 vote against a bill | votar en contra de un proyecto | c
 vote in favor of a bill | votar a favor de un proyecto | c
-win a seat | ganar un escaño | c
+win a seat | ganar una curul | c
 win an election | ganar unas elecciones | c
 bipartisan | bipartidista | w
 centrist | de centro | w
@@ -1557,7 +1557,7 @@ stem | derivarse | w
 arise from | surgir de | w
 derive from | derivar de | w
 contribute to | contribuir a | w
-lead to | conducir a | w
+lead to | llevar a | w
 result in | dar como resultado | w
 result from | ser resultado de | w
 be attributed to | atribuirse a | w
@@ -1697,8 +1697,8 @@ incite violence | incitar a la violencia | c
 induce | inducir | w
 influence a decision | influir en una decisión | c
 instigate | instigar | w
-lead directly to | conducir directamente a | c
-lead to a breakdown | conducir a una ruptura | c
+lead directly to | llevar directamente a | c
+lead to a breakdown | llevar a una ruptura | c
 make a difference | marcar la diferencia | c
 necessitate | requerir | w
 originate from | originarse en | c
@@ -1736,7 +1736,7 @@ in light of | a la luz de | e
 in response to | en respuesta a | e
 inasmuch as | en la medida en que | e
 it follows that | se deduce que | e
-leading to | que conduce a | e
+leading to | que lleva a | e
 on the grounds that | con el argumento de que | e
 seeing as | ya que | e
 so that | para que | e
@@ -1975,7 +1975,7 @@ competitive edge | ventaja competitiva | c
 major setback | revés importante | c
 hidden cost | costo oculto | c
 added bonus | ventaja adicional | c
-mixed blessing | arma de doble filo | c
+mixed blessing | algo con ventajas y desventajas | c
 double-edged sword | arma de doble filo | e
 outweigh the risks | superar los riesgos | c
 weigh the options | sopesar las opciones | c
@@ -2025,7 +2025,7 @@ a high risk | un alto riesgo | c
 a fair compromise | un acuerdo justo | c
 a difficult choice | una elección difícil | c
 a tough call | una decisión difícil de tomar | c
-a judgment call | una decisión personal | c
+a judgment call | una decisión a criterio propio | c
 a good balance | un buen equilibrio | c
 a delicate balance | un equilibrio delicado | c
 a false economy | un ahorro que sale caro | c
@@ -2038,7 +2038,7 @@ a practical alternative | una alternativa práctica | c
 a realistic option | una opción realista | c
 a good value option | una opción con buena relación calidad-precio | c
 a real bonus | un verdadero plus | c
-a selling point | un punto de venta | c
+a selling point | un argumento de venta | c
 a strong point | un punto fuerte | c
 a weak point | un punto débil | c
 a win-lose situation | una situación en la que uno pierde | c
@@ -2166,7 +2166,7 @@ a small sacrifice | un pequeño sacrificio | c
 claim | afirmar | w
 assert | aseverar | w
 contend | sostener | w
-maintain | mantener | w
+maintain | sostener | w
 argue | argumentar | w
 refute | refutar | w
 rebut | rebatir | w
@@ -2301,7 +2301,7 @@ argue in favor of | argumentar a favor de | c
 argue against | argumentar en contra de | c
 back down from your position | retirarte de tu postura | c
 base your argument on facts | basar tu argumento en hechos | c
-beg the question | plantear la pregunta | e
+beg the question | llevar a preguntarse | e
 bring up an objection | presentar una objeción | c
 call into question | poner en duda | e
 challenge an assumption | cuestionar una suposición | c

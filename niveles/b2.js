@@ -71,7 +71,7 @@ a fleeting romance | un romance pasajero | c
 a marriage of convenience | un matrimonio por conveniencia | c
 a marriage proposal | una propuesta de matrimonio | c
 a broken marriage | un matrimonio roto | c
-a broken home | un hogar desestructurado | c
+a broken home | un hogar desintegrado | c
 a messy divorce | un divorcio complicado | c
 a bitter argument | una discusión amarga | c
 a heated argument | una discusión acalorada | c
@@ -127,7 +127,7 @@ partner in crime | compinche | e
 better half | media naranja | e
 get involved with someone | involucrarse con alguien | c
 get serious about someone | ponerse serio con alguien | c
-get hitched | casarse informalmente | e
+get hitched | casarse (coloquial) | e
 fall madly in love | enamorarse locamente | c
 fall out of love | desenamorarse | c
 fall head over heels | enamorarse perdidamente | e
@@ -141,7 +141,7 @@ have a lot of respect for someone | tener mucho respeto por alguien | c
 have chemistry | tener química | c
 have your ups and downs | tener tus altibajos | c
 make a commitment | asumir un compromiso | c
-make amends | enmendar | c
+make amends | reparar el daño | c
 make peace with someone | hacer las paces con alguien | c
 make it up to someone | compensarle algo a alguien | e
 make the first move | dar el primer paso | c
@@ -158,8 +158,8 @@ show your true colors | mostrar tu verdadera cara | e
 settle down with someone | sentar cabeza con alguien | c
 split up after ten years | separarse después de diez años | c
 walk out on someone | abandonar a alguien | v
-dump your boyfriend | botar a tu novio | c
-ghost someone | desaparecer sin avisar a alguien | c
+dump your boyfriend | terminarle a tu novio | c
+ghost someone | desaparecerle a alguien sin explicación | c
 flirt with someone | coquetear con alguien | c
 court someone | cortejar a alguien | c
 woo someone | galantear a alguien | c
@@ -171,12 +171,12 @@ drive someone away | alejar a alguien | c
 grow closer | acercarse más | c
 take a break from a relationship | darse un tiempo en una relación | c
 move on from a relationship | pasar la página de una relación | c
-get on like a house on fire with someone | llevarse de maravilla con alguien más | e
+get on like a house on fire with someone | llevarse de maravilla con alguien | e
 at odds with someone | en desacuerdo con alguien | e
 on the rocks | en crisis | e
 head over heels | loco de amor | e
 like two peas in a pod | como dos gotas de agua | e
-through thick and thin | en las buenas y en las malas juntos | e
+through thick and thin | en las buenas y en las malas | e
 the apple of your eye | la niña de tus ojos | e
 faithful | fiel | w
 unfaithful | infiel | w
@@ -333,11 +333,11 @@ excitement | emoción | w
 enthusiasm | entusiasmo | w
 compassion | compasión | w
 empathy | empatía | w
-sympathy | solidaridad | w
+sympathy | pésame, comprensión | w
 loneliness | soledad | w
 boredom | aburrimiento | w
 frustration | frustración | w
-anxiety | nerviosismo | w
+anxiety | ansiedad | w
 relief | alivio | w
 regret | arrepentimiento | w
 gratitude | gratitud | w
@@ -376,8 +376,8 @@ reduce someone to tears | hacer llorar a alguien | c
 weep with joy | llorar de alegría | c
 scream with delight | gritar de alegría | c
 jump for joy | saltar de alegría | c
-sulk | hacer pataleta | w
-brood | rumiar | w
+sulk | poner mala cara, enfurruñarse | w
+brood | darle vueltas a algo | w
 weep | llorar desconsolado | w
 grieve | hacer duelo | w
 despise | despreciar | w
@@ -385,7 +385,7 @@ long for | anhelar | w
 ache for someone | anhelar a alguien | c
 moved | conmovido | w
 touched | emocionado | w
-upset | molesto | w
+upset | afectado, disgustado | w
 gloomy | sombrío | w
 sulky | malhumorado | w
 tearful | lloroso | w
@@ -533,7 +533,7 @@ accuracy | exactitud | w
 transparency | transparencia | w
 anchor | presentador principal | w
 commentator | comentarista | w
-pundit | experto en medios | w
+pundit | analista, comentarista experto | w
 spin doctor | asesor de imagen | c
 newsroom | sala de redacción | w
 footage | imágenes filmadas | w
@@ -561,7 +561,7 @@ report live from the scene | informar en vivo desde el lugar | c
 reveal your sources | revelar tus fuentes | c
 speak to the press | hablar con la prensa | c
 sue a newspaper | demandar a un periódico | c
-tip off the police | darle el soplo a la policía | c
+tip off the police | darle el pitazo a la policía | c
 tune in to the news | sintonizar las noticias | c
 verify a source | verificar una fuente | c
 balanced | equilibrado | w
@@ -612,7 +612,7 @@ a banner headline | un titular a toda página | c
     { id: "b2-war-peace", w: `
 armed conflict | conflicto armado | c
 civil war | guerra civil | c
-ceasefire | alto el fuego | w
+ceasefire | cese al fuego | w
 peace treaty | tratado de paz | c
 peace talks | conversaciones de paz | c
 peacekeeping forces | fuerzas de paz | c
@@ -648,7 +648,7 @@ surrender | rendirse | w
 flee the country | huir del país | c
 seek asylum | pedir asilo | c
 negotiate peace | negociar la paz | c
-call a ceasefire | decretar un alto el fuego | c
+call a ceasefire | decretar un cese al fuego | c
 lay down your arms | deponer las armas | c
 go to war | ir a la guerra | c
 war-torn | devastado por la guerra | w
@@ -757,7 +757,7 @@ tension | tensión | w
 victory in battle | victoria en batalla | c
 reconciliation after war | reconciliación tras la guerra | c
 disarmament | desarme | w
-break a ceasefire | romper un alto el fuego | c
+break a ceasefire | romper un cese al fuego | c
 bomb a city | bombardear una ciudad | c
 capture a town | capturar un pueblo | c
 carry out an attack | realizar un ataque | c
@@ -807,7 +807,7 @@ war-weary | cansado de la guerra | w
 pacifist | pacifista | w
 displaced people | personas desplazadas | c
 safe zone | zona protegida | c
-air raid | ataque aéreo nocturno | c
+air raid | bombardeo aéreo | c
 go into exile | exiliarse | c
 stand down | retirarse del conflicto | v
 ` },
@@ -826,7 +826,7 @@ carbon footprint | huella de carbono | c
 guided excursion | excursión guiada | c
 cruise ship | crucero | c
 stopover | parada | w
-overcrowding | hacinamiento | w
+overcrowding | aglomeración, masificación | w
 boost the local economy | impulsar la economía local | c
 attract visitors | atraer visitantes | c
 damage the environment | dañar el medio ambiente | c
@@ -920,7 +920,7 @@ hospitality industry | sector hotelero | c
 holidaymaker | vacacionista | w
 globetrotter | trotamundos | w
 excursionist | excursionista | w
-concierge | conserje | w
+concierge | encargado de atención al huésped | w
 memorabilia | recuerdos históricos | w
 go on safari | irse de safari | c
 go on a cruise around the Caribbean | ir en crucero por el Caribe | c
@@ -1301,7 +1301,7 @@ a stockbroker | un corredor de bolsa | c
 a trust fund | un fondo fiduciario | c
 a hedge fund | un fondo de cobertura | c
 a bank robbery | un atraco bancario | c
-a bank holiday | un día festivo bancario | c
+a bank holiday | un día festivo | c
 a cash flow problem | un problema de flujo de caja | c
 a falling currency | una moneda en caída | c
 a strong currency | una moneda fuerte | c
@@ -1436,7 +1436,7 @@ hood of the car | capó del carro | c
 exhaust pipe | exosto | c
 license plate | placa | c
 windshield wipers | limpiaparabrisas | c
-speed camera | cámara de velocidad | c
+speed camera | cámara de fotomultas | c
 toll road | vía con peaje | c
 toll booth | peaje | c
 service station | estación de servicio | c
@@ -1485,7 +1485,7 @@ a sharp bend | una curva cerrada | c
 a blind corner | una esquina sin visibilidad | c
 a steep hill | una cuesta empinada | c
 a narrow bridge | un puente angosto | c
-a bumpy road | una vía llena de baches | c
+a bumpy road | una vía llena de huecos | c
 a winding road | una carretera con muchas curvas | c
 a two-lane road | una carretera de dos carriles | c
 a dual carriageway | una doble calzada | c
@@ -1534,7 +1534,7 @@ air conditioning in the car | aire acondicionado del carro | c
 brake pedal | pedal del freno | c
 child seat | silla infantil | c
 cruise control | control de velocidad | c
-drink-driving | conducir ebrio | w
+drink-driving | manejar ebrio | w
 driver's seat | puesto del conductor | c
 driving instructor | instructor de manejo | c
 driving school | escuela de conducción | c
@@ -1549,7 +1549,7 @@ low beams | luces bajas | c
 main road | carretera principal | c
 motor insurance | seguro de vehículos | c
 mountain road | carretera de montaña | c
-number plate | matrícula | c
+number plate | placa | c
 oil leak | fuga de aceite | c
 parallel parking | parqueo en paralelo | c
 passenger seat | puesto del copiloto | c
@@ -1593,7 +1593,7 @@ tow | remolcar | w
 adjust your mirror | ajustar tu espejo | c
 be involved in an accident | verse involucrado en un accidente | c
 be caught speeding | ser sorprendido con exceso de velocidad | c
-be banned from driving | tener prohibido conducir | c
+be banned from driving | tener prohibido manejar | c
 block the road | bloquear la vía | c
 break down on a bridge | vararse en un puente | c
 brake suddenly | frenar de repente | c
@@ -1756,7 +1756,7 @@ hospital ward | pabellón de hospital | c
 junior doctor | médico residente | c
 lung disease | enfermedad pulmonar | c
 medical advice | consejo médico | c
-medical attention | atención médica urgente | c
+medical attention | atención médica | c
 medical research | investigación médica | c
 medical treatment | tratamiento médico | c
 mental health | salud mental | c
@@ -1890,7 +1890,7 @@ negotiate a salary | negociar un salario | c
 be snowed under | estar hasta el cuello de trabajo | e
 a full-time position | un cargo de tiempo completo | c
 a part-time position | un cargo de medio tiempo | c
-a permanent contract | un contrato indefinido | c
+a permanent contract | un contrato a término indefinido | c
 a temporary contract | un contrato temporal | c
 a zero-hours contract | un contrato sin horas garantizadas | c
 a fixed-term contract | un contrato a término fijo | c
@@ -1931,7 +1931,7 @@ a shop steward | un delegado sindical | c
 a union leader | un líder sindical | c
 a workers' strike | una huelga de trabajadores | c
 a general strike | un paro general | c
-a sit-in | una sentada | c
+a sit-in | un plantón | c
 a business consultant | un consultor de negocios | c
 a health and safety officer | un responsable de salud y seguridad | c
 a retirement party | una fiesta de jubilación | c
@@ -1966,7 +1966,7 @@ job prospects | perspectivas de empleo | c
 long-term unemployment | desempleo de larga duración | c
 manual labor | trabajo manual | c
 mass layoffs | despidos masivos | c
-monthly paycheck | cheque mensual | c
+monthly paycheck | pago mensual | c
 night work | trabajo nocturno | c
 office politics | política de oficina | c
 paid leave | licencia remunerada | c
@@ -2063,7 +2063,7 @@ peer pressure | presión de grupo | c
 gap year | año sabático | c
 academic achievement | logro académico | c
 do a degree in law | estudiar derecho | c
-major in biology | especializarse en biología | c
+major in biology | hacer la carrera de biología | c
 write a thesis | escribir una tesis | c
 submit an assignment | entregar un trabajo | c
 meet entry requirements | cumplir los requisitos de ingreso | c
@@ -2108,7 +2108,7 @@ a course of study | un programa de estudios | c
 a course requirement | un requisito del curso | c
 a lecture hall | un auditorio | c
 a lecture on history | una clase magistral de historia | c
-a university lecturer | un profesor universitario titular | c
+a university lecturer | un profesor universitario | c
 a visiting professor | un profesor invitado | c
 a head of department | un jefe de departamento | c
 a school principal | un rector de colegio | c
@@ -2207,12 +2207,12 @@ meet a deadline for an essay | entregar a tiempo un ensayo | c
 play truant | capar clases | c
 pursue a degree | cursar una carrera | c
 read for a degree | estudiar una carrera en Reino Unido | c
-resit an exam | repetir un examen reprobado | c
+resit an exam | habilitar un examen | c
 sit an exam | presentar un examen formal | c
 take a gap year | tomar un año sabático | c
 teach a class | dar una clase | c
 work towards a degree | trabajar por obtener un título | c
-write a dissertation | escribir una disertación | c
+write a dissertation | escribir un trabajo de grado | c
 bilingual | bilingüe | w
 illiterate | analfabeta | w
 literate | alfabetizado | w
@@ -2234,7 +2234,7 @@ a student exchange | un intercambio estudiantil | c
 a science degree | un título en ciencias | c
 a law degree | un título de derecho | c
 a medical degree | un título de medicina | c
-a teaching qualification | una licencia para enseñar | c
+a teaching qualification | un título de docente | c
 a bachelor's in history | un pregrado en historia | c
 a free education | una educación gratuita | c
 a thirst for knowledge | una sed de conocimiento | c
@@ -2287,7 +2287,7 @@ win an award | ganar un premio | c
 set a new record | establecer un nuevo récord | c
 climb Mount Everest | escalar el Everest | c
 run a marathon | correr una maratón | c
-beat the odds | superar las probabilidades | c
+beat the odds | vencer todos los pronósticos | c
 bounce back | recuperarse | v
 keep your chin up | no desanimarse | e
 the sky's the limit | el cielo es el límite | e
@@ -2446,7 +2446,7 @@ bear fruit | dar fruto | e
 dairy | lácteos | w
 poultry | aves de corral | w
 seafood | mariscos | w
-shellfish | crustáceos | w
+shellfish | mariscos (crustáceos y moluscos) | w
 whole grains | granos integrales | c
 legumes | legumbres | w
 lentils | lentejas | w
@@ -2464,7 +2464,7 @@ low-fat yogurt | yogur bajo en grasa | c
 sugar-free | sin azúcar | w
 gluten-free | sin gluten | w
 organic produce | productos orgánicos | c
-free-range eggs | huevos de gallina libre | c
+free-range eggs | huevos campesinos | c
 processed food | comida procesada | c
 genetically modified food | alimentos transgénicos | c
 locally sourced | de origen local | w
@@ -2495,7 +2495,7 @@ a can of chickpeas | una lata de garbanzos | c
 a carton of soy milk | una caja de leche de soya | c
 a packet of dried soup | un sobre de sopa instantánea | c
 a loaf of whole-wheat bread | un pan integral entero | c
-a bar of dark chocolate | una barra de chocolate negro | c
+a bar of dark chocolate | una barra de chocolate oscuro | c
 a block of cheese | un bloque de queso | c
 a bag of frozen peas | una bolsa de arvejas congeladas | c
 a bag of mixed nuts | una bolsa de frutos secos mixtos | c
@@ -2538,7 +2538,7 @@ cold-pressed oil | aceite prensado en frío | c
 cottage cheese | requesón | c
 cream cheese | queso crema | c
 cured meats | carnes curadas | c
-dark chocolate | chocolate negro | c
+dark chocolate | chocolate oscuro | c
 extra virgin olive oil | aceite de oliva extra virgen | c
 fat-free milk | leche sin grasa | c
 farm-fresh eggs | huevos frescos de granja | c
@@ -2665,7 +2665,7 @@ Best before the end of March. | Consumir preferentemente antes de finales de mar
 murmur | murmurar | w
 mumble | balbucear | w
 stutter | tartamudear | w
-yell | vociferar | w
+yell | gritar | w
 scream | chillar | w
 groan | gemir | w
 moan | quejarse | w
@@ -2685,7 +2685,7 @@ hiss | sisear | w
 ring | sonar | w
 beep | pitar | w
 click your fingers | chasquear los dedos | c
-tap on the door | golpear suave la puerta | c
+tap on the door | tocar suave la puerta | c
 slam the door | tirar la puerta | c
 raise your voice | levantar la voz | c
 lower your voice | bajar la voz | c
@@ -2698,7 +2698,7 @@ soft voice | voz suave | c
 deafening noise | ruido ensordecedor | c
 faint sound | sonido débil | c
 tone of voice | tono de voz | c
-pitch-black silence | silencio absoluto | c
+dead silence | silencio absoluto | c
 at the top of your voice | a todo pulmón | e
 sound asleep and snoring | profundamente dormido y roncando | c
 cry out in pain | gritar de dolor | c
@@ -2731,7 +2731,7 @@ a foreign accent | un acento extranjero | c
 a loud bang | un golpe fuerte | c
 a loud crash | un estruendo | c
 a sudden bang | un estallido repentino | c
-a dull thud | un golpe sordo fuerte | c
+a dull thud | un ruido sordo | c
 a sharp crack | un chasquido seco | c
 a high-pitched scream | un grito agudo | c
 a blood-curdling scream | un grito espeluznante | c
@@ -2743,7 +2743,7 @@ a round of applause | un aplauso | c
 a deafening roar | un rugido ensordecedor | c
 a low growl | un gruñido bajo | c
 a gentle hum | un zumbido suave | c
-a distant rumble | un rumor lejano | c
+a distant rumble | un retumbo lejano | c
 a ringing sound | un sonido de timbre | c
 a rustling sound | un sonido de roce | c
 a tapping sound | un sonido de golpecitos | c
@@ -2763,7 +2763,7 @@ an eerie silence | un silencio inquietante | c
 an awkward silence | un silencio incómodo | c
 a stunned silence | un silencio de asombro | c
 background noise | ruido de fondo | c
-car horn | pito del carro sonando | c
+car horn | pito del carro | c
 clap of thunder | estruendo de trueno | c
 church bells | campanas de la iglesia | c
 crashing waves | olas rompiendo | c
@@ -2825,7 +2825,7 @@ sing out of tune | cantar desafinado | c
 sing in tune | cantar afinado | c
 slam on the brakes | frenar en seco de golpe | c
 speak in a low voice | hablar en voz baja | c
-speak with a lisp | hablar ceceando | c
+speak with a lisp | hablar con frenillo | c
 strain your voice | forzar la voz | c
 turn the volume down | bajar el volumen | c
 whisper in someone's ear | susurrarle al oído a alguien | c
@@ -3026,7 +3026,7 @@ propose a toast | proponer un brindis | c
 reply to an invitation | responder una invitación | c
 see someone off | despedir a alguien | v
 send out invitations | enviar invitaciones | c
-shake hands with someone | darle la mano a alguien más | c
+shake hands with someone | darle la mano a alguien | c
 stay until the end | quedarse hasta el final | c
 talk about the weather at a party | hablar del clima en una fiesta | c
 thank your host | agradecer a tu anfitrión | c
@@ -3221,12 +3221,12 @@ narration | narración | w
 be nominated for an Oscar | ser nominado a un Óscar | c
 be set in the 1920s | estar ambientada en los años veinte | c
 be released next month | estrenarse el próximo mes | c
-be based on a best-seller | estar basada en un superventas | c
+be based on a best-seller | estar basada en un éxito de ventas | c
 be dubbed into Spanish | estar doblada al español | c
 be full of clichés | estar llena de clichés | c
 be well worth watching | valer mucho la pena verla | c
 be a let-down | ser una decepción | c
-binge on a series | darse un atracón de una serie | c
+binge on a series | ver una serie de corrido | c
 cast an actor | elegir a un actor | c
 direct a film | dirigir una película de cine | c
 give a great performance | hacer una gran actuación | c
@@ -3308,7 +3308,7 @@ cloud backup | copia en la nube | c
 fingerprint sensor | sensor de huella | c
 voice assistant | asistente de voz | c
 data plan | plan de datos | c
-roaming charges | cargos por itinerancia | c
+roaming charges | cargos por roaming | c
 QR code | código QR | c
 screen mirroring | duplicación de pantalla | c
 software glitch | falla de software | c
@@ -3356,7 +3356,7 @@ a SIM card | una tarjeta SIM | c
 a memory stick | una memoria portátil | c
 a voice message on your phone | un mensaje de voz en tu celular | c
 a warning message | un mensaje de advertencia | c
-a pop-up window | una ventana emergente grande | c
+a pop-up window | una ventana emergente | c
 a drop-down menu | un menú desplegable | c
 a home button | un botón de inicio | c
 a volume button | un botón de volumen | c
@@ -3386,7 +3386,7 @@ file size | tamaño del archivo | c
 flash drive | memoria flash | c
 flight mode | modo avión | c
 headphone jack | conector de audífonos | c
-hard disk | disco rígido | c
+hard disk | disco duro | c
 internet settings | ajustes de internet | c
 keyboard shortcut | atajo de teclado | c
 night mode | modo nocturno | c
@@ -3419,7 +3419,7 @@ shortcut | atajo | w
 plug-in | complemento | w
 activate your account | activar tu cuenta | c
 adjust the volume | ajustar el volumen | c
-adjust the settings | ajustar los ajustes | c
+adjust the settings | cambiar la configuración | c
 back up your phone | hacer copia de tu celular | c
 block a number | bloquear un número | c
 charge your laptop | cargar tu portátil | c
@@ -3480,7 +3480,7 @@ Have you tried turning it off and on? | ¿Ya probaste apagarlo y prenderlo? | p
 ` },
     { id: "b2-phrasal-verbs-1", w: `
 account for | explicar | v
-back down | ceder | v
+back down | echarse para atrás, retractarse | v
 back out | echarse para atrás | v
 blow up | explotar | v
 break into | entrar a la fuerza | v
@@ -3674,7 +3674,7 @@ keep up appearances | mantener las apariencias | c
 keep up with the neighbors | no quedarse atrás de los vecinos | c
 kick up a fuss | armar un escándalo | e
 knock back a drink | tomarse un trago de golpe | c
-knock down a building | demoler un edificio de un golpe | c
+knock down a building | demoler un edificio | c
 lead up to the election | preceder a las elecciones | c
 lean towards an idea | inclinarse por una idea | c
 log on to the system | entrar al sistema | c
@@ -3735,7 +3735,7 @@ lash out at someone | arremeter contra alguien | c
 lay down the law | imponer la ley | e
 lay off staff | despedir personal | c
 lay out a plan | exponer un plan | c
-lead to an argument | conducir a una discusión | c
+lead to an argument | terminar en una discusión | c
 leave behind your worries | dejar atrás tus preocupaciones | c
 leave out the details | omitir los detalles | c
 let down a friend | fallarle a un amigo | c
@@ -3764,7 +3764,7 @@ make up a story for the kids | inventar una historia para los niños | c
 make use of | aprovechar | e
 map out your future | planear tu futuro | c
 mark down prices | rebajar precios | c
-mess around | hacer el tonto | v
+mess around | hacer bobadas | v
 miss out on an opportunity | perderse una oportunidad | c
 mix up two names | confundir dos nombres | c
 move on to the next point | pasar al siguiente punto | c
@@ -3837,7 +3837,7 @@ run out of ideas | quedarse sin ideas | c
 run over the plan again | repasar el plan otra vez | c
 run through the details | repasar rápidamente los detalles | c
 rush into a decision | precipitarse en una decisión | c
-scale down | reducir a escala | v
+scale down | reducir el tamaño de algo | v
 scrape through an exam | aprobar un examen a duras penas | c
 see someone off at the airport | despedir a alguien en el aeropuerto | c
 see through a lie | descubrir una mentira | c
@@ -3861,7 +3861,7 @@ shut down a factory | cerrar una fábrica definitivamente | c
 sign in at reception | registrarse en recepción | c
 sign off an email | terminar un correo | c
 single out | destacar | v
-sink in | calar | v
+sink in | asimilarse (una noticia) | v
 sit back and relax | sentarte y relajarte | c
 sit on a committee | formar parte de un comité | c
 slip away | irse sin que lo noten | v
@@ -3924,17 +3924,17 @@ use up all the milk | terminarse toda la leche | c
 wait up for someone | esperar despierto a alguien | c
 walk off with a prize | llevarse un premio | c
 warm up the car | calentar el carro | c
-wash away the soil | arrastrar el suelo | c
+wash away the soil | arrastrar la tierra | c
 watch out for traffic | tener cuidado con el tráfico | c
 water down | diluir | v
 wear down | desgastar poco a poco | v
-weigh up the options | sopesar las opciones de compra | c
+weigh up the options | sopesar las opciones | c
 wind up in hospital | acabar en el hospital | c
 wind up | acabar | v
 wipe out a debt | eliminar una deuda | c
 wish away your problems | desear que desaparezcan tus problemas | c
 work off the calories | quemar las calorías | c
-work out a solution | encontrar una solución trabajando | c
+work out a solution | dar con una solución | c
 work out the cost | calcular el costo | c
 work your way through college | costearte la universidad trabajando | c
 wrap up a meeting | concluir una reunión | c
