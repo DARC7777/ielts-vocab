@@ -19,4 +19,5 @@ const PROF_FAMILIES = [
   { id: 'research', icon: '🔬', n: 2002, en: 'Research, Science & Laboratory', es: 'Investigación, ciencia y laboratorio', jobs: 'Research Scientist, Chemist, Physicist, Statistician, Laboratory Technician' },
   { id: 'legal', icon: '⚖️', n: 2000, en: 'Legal, Compliance & International Trade', es: 'Derecho, cumplimiento y comercio internacional', jobs: 'Lawyer, Compliance Officer, Contract Manager, International Trade Specialist, Customs Compliance Specialist' },
   { id: 'hr', icon: '👥', n: 2002, en: 'Human Resources, Education & Communication', es: 'Recursos humanos, educación y comunicación', jobs: 'HR Specialist, Recruiter, Corporate Trainer, Teacher, Technical Writer, Communications Specialist' },
+  { id: 'security', icon: '🛡️', n: 2028, en: 'Defense, Security & Law Enforcement', es: 'Fuerza Pública, defensa y seguridad', jobs: 'Army Soldier, Police Officer, Marine, Air Force Airman, Security Guard, Peacekeeper' },
 ];

@@ -21,7 +21,7 @@ App web (PWA) para practicar vocabulario, verbos, tiempos verbales y gramática 
 | ❤️ **3 vidas o ilimitadas** | Elige **❤️ 3 vidas** o **♾️ Ilimitadas** en el inicio, en cada nivel y en cada profesión. Con vidas ilimitadas el turno nunca se corta y en el quiz ves ❤️ ∞. También puedes abrir la versión con vidas ilimitadas directamente: https://darc7777.github.io/ielts-vocab/?vidas=ilimitadas (y `?vidas=3` para volver). |
 | 🔥 **Racha y racha de días** | Igual que antes. Las palabras que fallas se guardan, aparecen mezcladas en los turnos siguientes (hasta un 15 %) y puedes repasarlas aparte. |
 | 📖 **Diccionario** | Buscador en inglés o español, filtros por categoría y tipo, formas de los verbos, traducción literal de las expresiones y acceso a las explicaciones. |
-| 💼 **Inglés para tu profesión** | Vocabulario técnico y frases del trabajo para 15 familias de profesiones (negocios, finanzas, salud, ingeniería, TI, datos, derecho…), con filtro por profesión. Ver la sección más abajo. |
+| 💼 **Inglés para tu profesión** | Vocabulario técnico y frases del trabajo para 16 familias de profesiones (negocios, finanzas, salud, ingeniería, TI, datos, derecho, Fuerza Pública…), con filtro por profesión. Ver la sección más abajo. |
 | ✕ **Salir del turno** | Puedes terminar un turno a la mitad y se guarda lo que llevas. La confirmación es una ventana de la propia app: antes usaba la del navegador, que en la app instalada a veces quedaba bloqueada y el turno seguía. |
 
 ---
@@ -244,7 +244,7 @@ Cada archivo tiene sus temas con una entrada por línea: `inglés | español | t
 
 ## 💼 Inglés para tu profesión
 
-Sección aparte (botón **💼 Inglés para tu profesión** del inicio) con vocabulario técnico y **frases reales del trabajo** para 15 familias de profesiones. Cada familia tiene un área *General* y una por cada profesión, así que puedes practicar todo o solo la tuya.
+Sección aparte (botón **💼 Inglés para tu profesión** del inicio) con vocabulario técnico y **frases reales del trabajo** para 16 familias de profesiones. Cada familia tiene un área *General* y una por cada profesión, así que puedes practicar todo o solo la tuya.
 
 - **Elegir:** la app recuerda tu familia y la muestra en el inicio (*Tu profesión: …*). Dentro puedes filtrar por profesión, por **Palabras** o **Frases**, y elegir la dirección y el número de preguntas.
 - **Practicar:** las opciones incorrectas son del mismo tipo (términos con términos, frases con frases) y, si hay suficientes, de la misma profesión, para que no sea demasiado fácil. Si dos términos comparten traducción (*Supplier* y *Vendor* = "Proveedor"), nunca aparecen juntos como opciones, así no hay dos respuestas válidas.
@@ -269,9 +269,10 @@ Sección aparte (botón **💼 Inglés para tu profesión** del inicio) con voca
 | 13 | 🔬 Investigación, ciencia y laboratorio | `prof/research.js` | Research Scientist, Chemist, Physicist, Statistician, Laboratory Technician | 1.692 | 310 | 2.002 |
 | 14 | ⚖️ Derecho, cumplimiento y comercio internacional | `prof/legal.js` | Lawyer, Compliance Officer, Contract Manager, International Trade Specialist, Customs Compliance Specialist | 1.652 | 348 | 2.000 |
 | 15 | 👥 Recursos humanos, educación y comunicación | `prof/hr.js` | HR Specialist, Recruiter, Corporate Trainer, Teacher, Technical Writer, Communications Specialist | 1.644 | 358 | 2.002 |
-| | **Total** | | | | | **30.169** |
+| 16 | 🛡️ Fuerza Pública, defensa y seguridad | `prof/security.js` | Army Soldier, Police Officer, Marine, Air Force Airman, Security Guard, Peacekeeper | 1.655 | 373 | 2.028 |
+| | **Total** | | | | | **32.197** |
 
-> **Meta cumplida: 2.000 o más palabras y frases por familia** (30.169 en total). Están escritas a partir de la terminología estándar de cada campo: manuales y glosarios técnicos, normas (ISO, NIIF, BPM, NSR-10…), prensa especializada y el lenguaje habitual en las empresas, con traducciones al español latinoamericano. Cada familia mezcla términos técnicos con frases reales de reuniones, correos, obra, laboratorio, consulta o audiencia.
+> **Meta cumplida: 2.000 o más palabras y frases por familia** (32.197 en total). Están escritas a partir de la terminología estándar de cada campo: manuales y glosarios técnicos, normas (ISO, NIIF, BPM, NSR-10…), prensa especializada y el lenguaje habitual en las empresas, con traducciones al español latinoamericano. Cada familia mezcla términos técnicos con frases reales de reuniones, correos, obra, laboratorio, consulta o audiencia.
 
 ### Cómo añadir palabras a una profesión
 
@@ -302,7 +303,7 @@ The books are closed for the month. | Los libros del mes ya están cerrados.
 | `manifest.json`, `icon-*.png` | Datos de la PWA para instalarla en el celular. |
 | `niveles/index.js` | Lista de los 6 niveles y sus 103 temas (nombre, ícono y número de entradas). |
 | `niveles/<nivel>.js` | Vocabulario de cada nivel, por tema. Se carga solo al abrir el nivel. |
-| `prof/index.js` | Lista de las 15 familias de profesiones (nombre, ícono, profesiones y número de entradas). |
+| `prof/index.js` | Lista de las 16 familias de profesiones (nombre, ícono, profesiones y número de entradas). |
 | `prof/<familia>.js` | Vocabulario y frases de cada familia, por profesión. Se carga solo al abrir la familia. |
 | `tools/check-prof.js` | Revisa los archivos de profesiones y actualiza los contadores: `node tools/check-prof.js`. |
 | `awl-check.html` | Herramienta para ver cuánta de la Academic Word List cubre `vocab.js`. |
